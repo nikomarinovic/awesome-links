@@ -181,6 +181,7 @@
 - [Resend](https://resend.com) — email API for developers.
 - [Supabase](https://supabase.com) — open-source backend platform built around PostgreSQL.
 - [REST Countries](https://restcountries.com) — API providing information about countries around the world.
+- [Free LLM API Hub](https://freellmapihub.com/) — open dataset of LLM APIs with free tiers or trial credits, each entry dated and linked to the provider's docs.
 
 <h3 id="maps">Maps</h3>
 
