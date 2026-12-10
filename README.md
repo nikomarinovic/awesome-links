@@ -127,6 +127,7 @@
 - [Alter Ego](https://cloudalterego.cafeboon.com) — One memory for your AI chats, with rules, a profile and work history stored as plain files in your own cloud.
 - [Enterprise Ego](https://enterpriseego.cafeboon.com) — I built Enterprise Ego to keep company AI conversations in the company's own storage for oversight and rules.
 - [ChatSequel](https://vertexforth.com/en/prax9/chatsequel/) — Free Chrome and Edge extension for timed ChatGPT continuation, per-tab controls, a continuation counter and context handoff.
+- [FreeAIGenerator.ai](https://freeaigenerator.ai/ai-image-generator/) — Free browser AI image generator: one free image per browser every 30 days with no signup, no card, plus local MP4 trimming in the same workspace.
 
 ---
 
@@ -518,6 +519,7 @@
   <a href="https://github.com/songwenlei"><img src=".github/avatars/songwenlei.svg" width="64" height="64" alt="songwenlei" title="songwenlei" /></a>
   <a href="https://github.com/tumingke0"><img src=".github/avatars/tumingke0.svg" width="64" height="64" alt="tumingke0" title="tumingke0" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
+  <a href="https://github.com/YAN555999"><img src=".github/avatars/YAN555999.svg" width="64" height="64" alt="YAN555999" title="YAN555999" /></a>
   <a href="https://github.com/zhangxingmao"><img src=".github/avatars/zhangxingmao.svg" width="64" height="64" alt="zhangxingmao" title="zhangxingmao" /></a>
   <a href="https://github.com/akii-technologies"><img src=".github/avatars/akii-technologies.svg" width="64" height="64" alt="akii-technologies" title="akii-technologies" /></a>
   <a href="https://github.com/Hinstein"><img src=".github/avatars/Hinstein.svg" width="64" height="64" alt="Hinstein" title="Hinstein" /></a>
