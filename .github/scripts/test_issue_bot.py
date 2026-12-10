@@ -1,10 +1,11 @@
 import os
 import tempfile
 import unittest
-from unittest.mock import ANY, patch
+from unittest.mock import patch
 
 from issue_bot import (
     add_resources,
+    create_issue_pull_request,
     infer_category,
     main,
     parse_resources,
@@ -207,6 +208,46 @@ class IssueBotTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "HTTPS"):
             parse_resources(issue)
 
+    def test_issue_pull_request_uses_unique_branch_and_issue_closing_reference(self):
+        commands = []
+        with tempfile.TemporaryDirectory() as temp_dir:
+            previous_cwd = os.getcwd()
+            try:
+                os.chdir(temp_dir)
+                with open("README.md", "w", encoding="utf-8") as file:
+                    file.write("base README")
+                with (
+                    patch.dict(
+                        os.environ,
+                        {
+                            "REPO": "owner/repo",
+                            "PULL_REQUEST_TOKEN": "test-token",
+                            "GITHUB_RUN_ID": "123",
+                            "GITHUB_RUN_ATTEMPT": "2",
+                        },
+                    ),
+                    patch(
+                        "issue_bot.run_command",
+                        side_effect=lambda args, env=None: (
+                            commands.append((args, env))
+                            or "https://github.com/owner/repo/pull/42"
+                        ),
+                    ),
+                ):
+                    url = create_issue_pull_request(23, "updated README")
+            finally:
+                os.chdir(previous_cwd)
+
+        self.assertEqual(url, "https://github.com/owner/repo/pull/42")
+        self.assertEqual(commands[0][0], ["git", "checkout", "-b", "issue-bot/23-123-2"])
+        self.assertEqual(commands[1][0], ["git", "config", "user.name", "github-actions[bot]"])
+        self.assertEqual(commands[3][0], ["git", "add", "--", "README.md"])
+        self.assertEqual(commands[5][0], ["git", "push", "origin", "issue-bot/23-123-2"])
+        create_pr_args, create_pr_env = commands[6]
+        self.assertEqual(create_pr_args[:3], ["gh", "pr", "create"])
+        self.assertEqual(create_pr_env["GH_TOKEN"], "test-token")
+        self.assertIn("Closes #23", create_pr_args[create_pr_args.index("--body") + 1])
+
     def test_non_link_issues_are_assigned_and_left_open(self):
         issue = {
             "number": 22,
@@ -233,7 +274,7 @@ class IssueBotTests(unittest.TestCase):
         add_label.assert_not_called()
         close.assert_not_called()
 
-    def test_link_issues_update_readme_and_close_after_validation(self):
+    def test_valid_link_issue_opens_pull_request_without_closing_issue(self):
         issue = {
             "number": 23,
             "title": "Please add this useful resource",
@@ -251,43 +292,36 @@ class IssueBotTests(unittest.TestCase):
             "section": "ai",
             "description": "A useful example resource.",
         }
-        with tempfile.TemporaryDirectory() as temp_dir:
-            previous_cwd = os.getcwd()
-            try:
-                os.chdir(temp_dir)
-                with open("README.md", "w", encoding="utf-8") as file:
-                    file.write("base README")
-                with (
-                    patch.dict(
-                        os.environ,
-                        {"REPO": "owner/repo", "ISSUE_NUMBER": "23", "OWNER_LOGIN": "owner"},
-                    ),
-                    patch(
-                        "issue_bot.gh_api",
-                        side_effect=[issue, []],
-                    ),
-                    patch("issue_bot.ensure_issue_assigned"),
-                    patch("issue_bot.gh_label_name"),
-                    patch("issue_bot.add_issue_label") as label,
-                    patch("issue_bot.parse_resources", return_value=[resource]),
-                    patch(
-                        "issue_bot.add_resources",
-                        return_value=("updated README", [resource]),
-                    ),
-                    patch("issue_bot.validate_resources", return_value=(True, [])),
-                    patch("issue_bot.commit_readme", return_value=True) as commit,
-                    patch("issue_bot.comment") as add_comment,
-                    patch("issue_bot.close_issue") as close,
-                ):
-                    main()
-            finally:
-                os.chdir(previous_cwd)
+        with (
+            patch.dict(
+                os.environ,
+                {"REPO": "owner/repo", "ISSUE_NUMBER": "23", "OWNER_LOGIN": "owner"},
+            ),
+            patch("issue_bot.gh_api", return_value=issue),
+            patch("issue_bot.ensure_issue_assigned"),
+            patch("issue_bot.gh_label_name"),
+            patch("issue_bot.add_issue_label") as label,
+            patch("issue_bot.parse_resources", return_value=[resource]),
+            patch(
+                "issue_bot.add_resources",
+                return_value=("updated README", [resource]),
+            ),
+            patch("issue_bot.existing_issue_pull_request", return_value=None),
+            patch("issue_bot.validate_resources", return_value=(True, [])),
+            patch(
+                "issue_bot.create_issue_pull_request",
+                return_value="https://github.com/owner/repo/pull/42",
+            ) as create_pr,
+            patch("issue_bot.comment") as add_comment,
+            patch("issue_bot.close_issue") as close,
+        ):
+            main()
 
         label.assert_called_once_with(23, "new resource")
-        commit.assert_called_once_with("23", ANY, "updated README", "SebastiaanBoon")
+        create_pr.assert_called_once_with("23", "updated README")
         add_comment.assert_called_once()
-        self.assertIn("README was updated by this issue", add_comment.call_args.args[1])
-        close.assert_called_once_with("23")
+        self.assertIn("pull request", add_comment.call_args.args[1])
+        close.assert_not_called()
 
 
 if __name__ == "__main__":

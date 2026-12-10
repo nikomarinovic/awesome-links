@@ -18,9 +18,10 @@ concurrency:
 
 jobs:
   check:
-    # skip drafts and the owner's own PRs (the owner can merge those by hand)
+    # Owner-created automated issue PRs still need the same validation and merge.
     if: >-
-      github.event.pull_request.user.login != github.repository_owner &&
+      (github.event.pull_request.user.login != github.repository_owner ||
+      contains(github.event.pull_request.body, '<!-- awesome-links-issue-pr:')) &&
       !github.event.pull_request.draft
     runs-on: ubuntu-latest
     steps:

@@ -377,44 +377,76 @@ def validate_resources(readme, updated_readme, reach_fn=reach, resolve_fn=check_
     )
 
 
-def commit_readme(issue_number, readme, updated_readme, contributor_login=None):
-    subprocess.run(["git", "fetch", "origin", "main"], check=True)
-    subprocess.run(["git", "merge", "--ff-only", "FETCH_HEAD"], check=True)
-    with open("README.md", encoding="utf-8") as file:
-        current_readme = file.read()
-    if current_readme != readme:
-        raise RuntimeError(
-            "The README changed during review. Please rerun the issue automation."
-        )
-    if current_readme == updated_readme:
-        return False
+def existing_issue_pull_request(issue_number):
+    repo = os.environ["REPO"]
+    marker = f"<!-- awesome-links-issue-pr:{issue_number} -->"
+    output = gh(
+        "api",
+        f"repos/{repo}/pulls?state=open&per_page=100",
+        "--paginate",
+        "--jq",
+        f'.[] | select((.body // "") | contains("{marker}")) | .html_url',
+    )
+    return output.strip().splitlines()[0] if output.strip() else None
+
+
+def run_command(args, env=None):
+    result = subprocess.run(args, capture_output=True, text=True, check=False, env=env)
+    if result.returncode:
+        detail = result.stderr.strip() or result.stdout.strip()
+        raise RuntimeError(f"{' '.join(args[:3])} failed: {detail}")
+    return result.stdout.strip()
+
+
+def create_issue_pull_request(issue_number, updated_readme):
+    repo = os.environ["REPO"]
+    run_id = os.environ.get("GITHUB_RUN_ID", "manual")
+    attempt = os.environ.get("GITHUB_RUN_ATTEMPT", "1")
+    branch = f"issue-bot/{issue_number}-{run_id}-{attempt}"
     with open("README.md", "w", encoding="utf-8") as file:
         file.write(updated_readme)
 
-    if contributor_login and contributor_login.lower() != "niko":
-        contributor_env = os.environ.copy()
-        contributor_env["CONTRIBUTOR_LOGIN"] = contributor_login
-        subprocess.run(
-            [sys.executable, ".github/scripts/contributors.py"],
-            check=True,
-            env=contributor_env,
-        )
-
-    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
-    subprocess.run(
+    run_command(["git", "checkout", "-b", branch])
+    run_command(["git", "config", "user.name", "github-actions[bot]"])
+    run_command(
         [
-            "git", "config", "user.email",
+            "git",
+            "config",
+            "user.email",
             "41898282+github-actions[bot]@users.noreply.github.com",
+        ]
+    )
+    run_command(["git", "add", "--", "README.md"])
+    run_command(
+        ["git", "commit", "-m", f"docs: add resources from issue #{issue_number}"]
+    )
+    run_command(["git", "push", "origin", branch])
+
+    env = os.environ.copy()
+    env["GH_TOKEN"] = os.environ["PULL_REQUEST_TOKEN"]
+    body = (
+        f"<!-- awesome-links-issue-pr:{issue_number} -->\n"
+        f"Closes #{issue_number}\n\n"
+        "Automated link suggestion. This pull request will be validated before merging."
+    )
+    return run_command(
+        [
+            "gh",
+            "pr",
+            "create",
+            "--repo",
+            repo,
+            "--base",
+            "main",
+            "--head",
+            branch,
+            "--title",
+            f"Add resources from issue #{issue_number}",
+            "--body",
+            body,
         ],
-        check=True,
+        env=env,
     )
-    subprocess.run(["git", "add", "-A"], check=True)
-    subprocess.run(
-        ["git", "commit", "-m", f"docs: add resources from issue #{issue_number}"],
-        check=True,
-    )
-    subprocess.run(["git", "push", "origin", "HEAD:main"], check=True)
-    return True
 
 
 def close_issue(issue_number):
@@ -458,7 +490,6 @@ def main():
     )
     add_issue_label(issue["number"], RESOURCE_LABEL)
 
-    committed = False
     try:
         resources = parse_resources(issue)
         with open("README.md", encoding="utf-8") as file:
@@ -482,6 +513,14 @@ def main():
                 "make changes or close the issue. The maintainer can review it.",
             )
             return
+        existing_pr = existing_issue_pull_request(issue_number)
+        if existing_pr:
+            comment(
+                issue["number"],
+                f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
+                f"An automated pull request is already open for this suggestion: {existing_pr}",
+            )
+            return
         valid, findings = validate_resources(readme, updated_readme)
         if not valid:
             details = "\n".join(findings)
@@ -492,46 +531,22 @@ def main():
                 f"left the issue open for your review:\n\n{details}",
             )
             return
-        issue_user = (issue.get("user") or {}).get("login")
-        committed = commit_readme(
-            issue_number,
-            readme,
-            updated_readme,
-            issue_user,
-        )
-        if not committed:
-            comment(
-                issue["number"],
-                f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
-                "The suggested links were already present; I made no changes "
-                "and left the issue open for your review.",
-            )
-            return
-        names = ", ".join(item["name"] for item in additions)
-        categories = ", ".join(dict.fromkeys(item["category"] for item in additions))
+        pull_request = create_issue_pull_request(issue_number, updated_readme)
         comment(
             issue["number"],
             f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
-            f"README was updated by this issue: I added {names} under "
-            f"{categories}. The automated link and content checks passed. "
-            "Closing this issue as completed.",
+            f"I opened an automated pull request for this suggestion: {pull_request}. "
+            "The existing pull request checks will validate it before it is merged. "
+            "This issue will close automatically when the pull request is merged.",
         )
-        close_issue(issue_number)
-        print(f"Added {names} to README and closed issue #{issue_number}.")
+        print(f"Opened {pull_request} for issue #{issue_number}.")
         return
     except (OSError, RuntimeError, ValueError, subprocess.CalledProcessError) as error:
-        if committed:
-            message = (
-                f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
-                "README was updated by this issue, but I could not close it "
-                f"automatically: {error} The maintainer can close it manually."
-            )
-        else:
-            message = (
-                f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
-                f"I could not safely prepare this link suggestion automatically: {error} "
-                "The issue is still open for maintainer review."
-            )
+        message = (
+            f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
+            f"I could not safely prepare this link suggestion automatically: {error} "
+            "The issue is still open for maintainer review."
+        )
         comment(issue["number"], message)
         print(f"Could not process issue #{issue_number}: {error}", file=sys.stderr)
         return
