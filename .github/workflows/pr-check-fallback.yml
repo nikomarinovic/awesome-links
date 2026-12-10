@@ -19,7 +19,9 @@ jobs:
   notify:
     if: >-
       github.event_name == 'workflow_dispatch' ||
-      github.event.workflow_run.conclusion != 'success'
+      github.event.workflow_run.conclusion == 'failure' ||
+      github.event.workflow_run.conclusion == 'timed_out' ||
+      github.event.workflow_run.conclusion == 'startup_failure'
     runs-on: ubuntu-latest
     steps:
       - name: Ask maintainer to review
@@ -28,7 +30,6 @@ jobs:
           REPO: ${{ github.repository }}
           EVENT_NAME: ${{ github.event_name }}
           PR_NUMBER: ${{ inputs.pull_number }}
-          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           RUN_URL: ${{ github.event.workflow_run.html_url }}
           OWNER_LOGIN: ${{ github.repository_owner }}
         run: |
@@ -39,7 +40,14 @@ jobs:
             fi
             PR_NUMBERS="$(gh api "repos/$REPO/pulls/$PR_NUMBER" --jq 'select(.state == "open") | .number')"
           else
-            PR_NUMBERS="$(gh api "repos/$REPO/pulls?state=open&per_page=100" --jq --arg sha "$HEAD_SHA" '.[] | select(.head.sha == $sha) | .number')"
+            PR_NUMBERS="$(jq -r '.workflow_run.pull_requests[]?.number // empty' "$GITHUB_EVENT_PATH")"
+            if [ -z "$PR_NUMBERS" ]; then
+              HEAD_BRANCH="$(jq -r '.workflow_run.head_branch // empty' "$GITHUB_EVENT_PATH")"
+              HEAD_OWNER="$(jq -r '.workflow_run.head_repository.owner.login // empty' "$GITHUB_EVENT_PATH")"
+              if [ -n "$HEAD_BRANCH" ] && [ -n "$HEAD_OWNER" ]; then
+                PR_NUMBERS="$(gh api "repos/$REPO/pulls" -f state=open -f base=main -f "head=$HEAD_OWNER:$HEAD_BRANCH" --jq '.[].number')"
+              fi
+            fi
           fi
 
           if [ -z "$PR_NUMBERS" ]; then
@@ -49,6 +57,18 @@ jobs:
 
           while IFS= read -r PR_NUMBER; do
             [ -n "$PR_NUMBER" ] || continue
+            if ! [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]; then
+              echo "Ignoring invalid pull request number: $PR_NUMBER"
+              continue
+            fi
+            if ! OPEN_PR_NUMBER="$(gh api "repos/$REPO/pulls/$PR_NUMBER" --jq 'select(.state == "open") | .number')"; then
+              echo "Could not verify that PR #$PR_NUMBER is open."
+              exit 1
+            fi
+            if [ -z "$OPEN_PR_NUMBER" ]; then
+              echo "PR #$PR_NUMBER is no longer open."
+              continue
+            fi
             gh api "repos/$REPO/issues/$PR_NUMBER/labels" --method POST -f 'labels[]=new resource' >/dev/null
             gh api "repos/$REPO/issues/$PR_NUMBER/assignees" --method POST -f "assignees[]=$OWNER_LOGIN" >/dev/null
 
