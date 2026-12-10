@@ -281,6 +281,7 @@
 - [Colors Visualizer](https://colors-visualizer.vercel.app) — create and preview color palettes in real time.
 - [Glassmorphism](https://glassmorphism.com) — glassmorphism CSS generator.
 - [Glassmorphism Generator](https://hype4.academy/tools/glassmorphism-generator) — visual glassmorphism generator with adjustable blur, refraction, and depth.
+- [Photo Tool Shed Color Palette Generator](https://phototoolshed.com/color-palette-generator/) — Extract a set of colors from a reference image in the browser.
 
 <h3 id="animation--motion">Animation & Motion</h3>
 
