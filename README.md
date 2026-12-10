@@ -507,16 +507,18 @@
   <a href="https://github.com/nikomarinovic"><img src=".github/avatars/nikomarinovic.svg" width="64" height="64" alt="nikomarinovic" title="nikomarinovic" /></a>
   <a href="https://github.com/Berry-hcy"><img src=".github/avatars/Berry-hcy.svg" width="64" height="64" alt="Berry-hcy" title="Berry-hcy" /></a>
   <a href="https://github.com/SSShooter"><img src=".github/avatars/SSShooter.svg" width="64" height="64" alt="SSShooter" title="SSShooter" /></a>
+  <a href="https://github.com/pacocartones"><img src=".github/avatars/pacocartones.svg" width="64" height="64" alt="pacocartones" title="pacocartones" /></a>
   <a href="https://github.com/pranshuchittora"><img src=".github/avatars/pranshuchittora.svg" width="64" height="64" alt="pranshuchittora" title="pranshuchittora" /></a>
   <a href="https://github.com/stewones"><img src=".github/avatars/stewones.svg" width="64" height="64" alt="stewones" title="stewones" /></a>
   <a href="https://github.com/ViggoZ"><img src=".github/avatars/ViggoZ.svg" width="64" height="64" alt="ViggoZ" title="ViggoZ" /></a>
   <a href="https://github.com/andsnw"><img src=".github/avatars/andsnw.svg" width="64" height="64" alt="andsnw" title="andsnw" /></a>
+  <a href="https://github.com/cooldk"><img src=".github/avatars/cooldk.svg" width="64" height="64" alt="cooldk" title="cooldk" /></a>
   <a href="https://github.com/leoncar2708"><img src=".github/avatars/leoncar2708.svg" width="64" height="64" alt="leoncar2708" title="leoncar2708" /></a>
   <a href="https://github.com/poirot1226"><img src=".github/avatars/poirot1226.svg" width="64" height="64" alt="poirot1226" title="poirot1226" /></a>
   <a href="https://github.com/songwenlei"><img src=".github/avatars/songwenlei.svg" width="64" height="64" alt="songwenlei" title="songwenlei" /></a>
   <a href="https://github.com/tumingke0"><img src=".github/avatars/tumingke0.svg" width="64" height="64" alt="tumingke0" title="tumingke0" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
-  <a href="https://github.com/happynocode"><img src=".github/avatars/happynocode.svg" width="64" height="64" alt="happynocode" title="happynocode" /></a>
+  <a href="https://github.com/zhangxingmao"><img src=".github/avatars/zhangxingmao.svg" width="64" height="64" alt="zhangxingmao" title="zhangxingmao" /></a>
   <a href="https://github.com/akii-technologies"><img src=".github/avatars/akii-technologies.svg" width="64" height="64" alt="akii-technologies" title="akii-technologies" /></a>
   <a href="https://github.com/Hinstein"><img src=".github/avatars/Hinstein.svg" width="64" height="64" alt="Hinstein" title="Hinstein" /></a>
   <a href="https://github.com/lamama9"><img src=".github/avatars/lamama9.svg" width="64" height="64" alt="lamama9" title="lamama9" /></a>
