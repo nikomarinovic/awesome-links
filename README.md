@@ -478,6 +478,7 @@
 - [iFixit](https://ifixit.com) — free repair guides and teardown documentation for electronics and devices.
 - [Periplus](https://periplus.app) — turns any topic, question, or PDF into a structured course with explanations, quizzes, and flashcards.
 - [Haptyk](https://haptyk.com) — velocity-sensitive mechanical keyboard sounds for MacBook, a Klack alternative for Mac.
+- [Klakk](https://tryklakk.com/en/keyboard-sounds/) — preview 14 mechanical keyboard sound packs in your browser, then try the paid Mac or Windows app free for three days.
 - [HomeByMe](https://home.by.me) — home design and planning tool.
 - [DebutPin](https://debutpin.com) — Free launch platform for indie makers to ship products, get voted, and collect permanent pins.
 - [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) — Free calculator for UK limited companies to estimate net proceeds, borrowing costs and possible repayment gaps for short-term property finance.
