@@ -378,6 +378,25 @@ class IssueStateTests(unittest.TestCase):
         assign.assert_not_called()
         add_comment.assert_not_called()
 
+    def test_category_suggestions_get_their_own_comment_and_are_left_open(self):
+        issue = {
+            "number": 8,
+            "title": "Category suggestion: Video tools",
+            "body": "### Suggested category name\n\nVideo tools\n",
+            "state": "open",
+        }
+        with (
+            patch.dict(os.environ, ENV),
+            patch("issue_bot.gh_api", return_value=issue),
+            patch("issue_bot.ensure_issue_assigned"),
+            patch("issue_bot.comment") as add_comment,
+            patch("issue_bot.close_issue") as close,
+        ):
+            process_issue("8", force=True)
+        self.assertIn("cannot create categories", add_comment.call_args.args[1])
+        self.assertEqual(add_comment.call_args.kwargs["state"], "ignored")
+        close.assert_not_called()
+
     def test_an_edited_issue_is_handled_again(self):
         issue = {"number": 7, "title": "Other", "body": "hello", "state": "open"}
         previous = {"body": "<!-- state:ignored hash:000000000000 -->"}

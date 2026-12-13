@@ -710,11 +710,21 @@ def process_issue(issue_number, force=False):
     if is_broken_report:
         return process_broken_link(issue, owner, digest)
     if not is_suggestion:
+        if title.casefold().startswith("category suggestion:"):
+            text = (
+                f"Assigned to @{owner}. I cannot create categories myself, so "
+                "the maintainer will review this request and add the category "
+                "by hand. Once it exists, links can be added to it."
+            )
+        else:
+            text = (
+                f"Assigned to @{owner}. I only process link suggestions and "
+                "broken-link reports, so I have not changed this issue. The "
+                "maintainer will review it."
+            )
         comment(
             issue["number"],
-            f"Assigned to @{owner}. I only process link suggestions and "
-            "broken-link reports, so I have not changed this issue. The "
-            "maintainer will review it.",
+            text,
             state="ignored",
             digest=digest,
         )

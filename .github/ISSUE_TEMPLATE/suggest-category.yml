@@ -1,0 +1,68 @@
+name: Suggest a Category
+description: Can't find a fitting category for your link? Suggest a new category or subcategory.
+title: "Category suggestion: "
+labels: ["category suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Don't see a category that fits your resource? Suggest one here.
+        The bot can't create categories, so the maintainer reviews every request and adds the category by hand.
+        Once it exists, your link can be added to it.
+
+  - type: input
+    id: category_name
+    attributes:
+      label: Suggested category name
+      description: What should the new category or subcategory be called?
+      placeholder: e.g. Video & Audio Tools
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category_kind
+    attributes:
+      label: Type
+      description: Should this be a main category or a subcategory of an existing one?
+      options:
+        - "New main category"
+        - "New subcategory"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: parent_category
+    attributes:
+      label: Parent category
+      description: Only for a subcategory. Which existing category should it go under?
+      options:
+        - "Not applicable (main category)"
+        - "AI"
+        - "Developer"
+        - "UI & Design"
+        - "Learning & Documentation"
+        - "Certificates"
+        - "Repositories"
+        - "Apps"
+        - "Miscellaneous"
+    validations:
+      required: false
+
+  - type: textarea
+    id: example_resources
+    attributes:
+      label: Example resources
+      description: Give a few resources (name and HTTPS link) that would belong in this category.
+      placeholder: |
+        Example Tool - https://example.com
+        Another Tool - https://example.org
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why is a new category needed?
+      description: Briefly explain why the existing categories don't fit.
+    validations:
+      required: false
