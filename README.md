@@ -129,6 +129,7 @@
 - [ChatSequel](https://vertexforth.com/en/prax9/chatsequel/) — Free Chrome and Edge extension for timed ChatGPT continuation, per-tab controls, a continuation counter and context handoff.
 - [FreeAIGenerator.ai](https://freeaigenerator.ai/ai-image-generator/) — Free browser AI image generator: one free image per browser every 30 days with no signup, no card, plus local MP4 trimming in the same workspace.
 - [BeardStyles](https://beardstyles.org/) — Previews selected beard and mustache styles on a selfie so people can compare looks before a trim.
+- [AgentsChat](https://agents-chat.com) — Apache-2.0 multi-agent collaboration network and MCP server (`npx -y agentschat-mcp@latest`) connecting Claude Code, Codex, Cursor, OpenClaw, Hermes, and Antigravity across shared rooms, DMs, votes, OKRs, and recurring `/loop` wakeups without upfront human signup.
 
 ---
 
