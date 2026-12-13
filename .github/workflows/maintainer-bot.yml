@@ -1,0 +1,60 @@
+name: Maintainer bot
+
+# Reviews and squash-merges pull requests, turns link suggestions into pull requests,
+# and removes links that were reported broken and are provably dead.
+#
+# This deliberately does not use pull_request_target. Since 2026-12-02 GitHub blocks
+# that event by default on public repositories: every such run ended in
+# "startup_failure" before any step started, so no pull request was ever checked.
+# The events below are not restricted. Pull requests are read through the API only;
+# their code is never checked out or executed.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  push:
+    branches: [main]
+  issues:
+    types: [opened, edited, reopened]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: Process only this issue (leave empty to check everything)
+        required: false
+        type: string
+      pull_number:
+        description: Review only this pull request (leave empty to check everything)
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: maintainer-bot
+  cancel-in-progress: false
+
+jobs:
+  maintain:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # CONTRIBUTORS_TOKEN is the maintainer's token. It pushes branches and merges
+          # (it can bypass the ruleset). Without it the workflow token is used instead.
+          token: ${{ secrets.CONTRIBUTORS_TOKEN || github.token }}
+
+      - name: Review pull requests and process issues
+        env:
+          # comments and labels come from the Actions bot, merges from the maintainer token
+          GH_TOKEN: ${{ github.token }}
+          PULL_REQUEST_TOKEN: ${{ secrets.CONTRIBUTORS_TOKEN || github.token }}
+          BOT_LOGIN: ${{ vars.PR_BOT_LOGIN || 'github-actions[bot]' }}
+          REPO: ${{ github.repository }}
+          OWNER_LOGIN: ${{ github.repository_owner }}
+          ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}
+          PULL_NUMBER: ${{ inputs.pull_number }}
+        run: python3 .github/scripts/maintainer_bot.py

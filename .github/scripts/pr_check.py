@@ -15,6 +15,7 @@ import re
 import socket
 import subprocess
 import sys
+import time
 import unicodedata
 import urllib.error
 import urllib.request
@@ -29,6 +30,10 @@ UA = "Mozilla/5.0 (compatible; awesome-links-checker/1.0)"
 ENTRY = re.compile(
     r"^- \[(?P<name>[^\]\n]{1,60})\]\((?P<url>https://[^)\s]+)\) [—–-] (?P<desc>.{5,300})$"
 )
+README_ENTRY = re.compile(r"^- \[(?P<name>[^\]\n]+)\]\((?P<url>https?://[^)\s]+)\)")
+# Only these answers prove that a link is dead. Timeouts, 5xx errors and sites that
+# block automated requests prove nothing, so they never lead to a removal.
+DEAD_LINK_DETAILS = {"HTTP 404", "HTTP 410"}
 EMBEDDED_LINK = re.compile(r"(?:https?://|www\.|!\[|\[[^\]]+\]\s*\(|<[^>]+>)", re.I)
 SHORTENERS = {"bit.ly", "t.co", "tinyurl.com", "goo.gl", "ow.ly", "is.gd", "buff.ly", "rebrand.ly"}
 CONTENT_RULES = {
@@ -338,6 +343,85 @@ def analyze(diff, changed, base_readme, reach_fn=reach, resolve_fn=check_host):
         else:
             good(f"**{safe(name, 60)}** — reachable; no restricted-content signals found ({detail})")
 
+    return state["ok"], lines
+
+
+def confirm_broken(url, reach_fn=reach, resolve_fn=check_host, attempts=2, delay=3,
+                   sleep=time.sleep):
+    """Return (True, detail) only for repeatable proof that a link is dead.
+
+    A single success, a timeout, a 5xx or a bot block means "not confirmed", so a
+    flaky site is never removed from the list.
+    """
+    host = urlparse(url).hostname or ""
+    detail = "no evidence"
+    for attempt in range(attempts):
+        if attempt:
+            sleep(delay)
+        host_error = resolve_fn(host)
+        if host_error == "domain does not resolve":
+            detail = host_error
+            continue
+        if host_error:
+            return False, host_error
+        reachable, detail, _ = reach_fn(url)
+        if reachable:
+            return False, detail
+        if detail not in DEAD_LINK_DETAILS:
+            return False, f"inconclusive ({detail})"
+    return True, detail
+
+
+def final_host(url):
+    """Return the host a link ends up on after redirects, or None if unknown."""
+    opener = urllib.request.build_opener(PublicHttpsRedirectHandler)
+    try:
+        request = urllib.request.Request(url, headers={"User-Agent": UA})
+        with opener.open(request, timeout=20) as resp:
+            return norm_host(urlparse(resp.geturl()).hostname or "")
+    except Exception:
+        return None
+
+
+def analyze_removal(diff, changed, confirm_fn=confirm_broken):
+    """Validate a pull request that only removes dead links. Return (ok, report_lines)."""
+    lines = []
+    state = {"ok": True}
+
+    def fail(msg):
+        state["ok"] = False
+        lines.append(f"- ❌ {msg}")
+
+    bad = [f"`{safe(n)}`" for n, status in changed if n != "README.md" or status != "modified"]
+    if bad or not changed:
+        fail("This pull request may only change `README.md`. "
+             + ("Found: " + ", ".join(bad) if bad else "No changes found."))
+        return False, lines
+    lines.append("- ✅ Only `README.md` was changed")
+
+    hunks = parse_diff(diff).get("README.md", [])
+    added = sum(1 for h in hunks for kind, _ in h if kind == "+")
+    if added:
+        fail(f"{added} line(s) were added. A removal pull request may only delete dead links.")
+        return False, lines
+    removed = [text for h in hunks for kind, text in h if kind == "-" and text.strip()]
+    if not removed:
+        fail("No resource lines were removed.")
+        return False, lines
+    if len(removed) > MAX_NEW_LINKS:
+        fail(f"Found {len(removed)} removed lines; the limit is {MAX_NEW_LINKS} per pull request.")
+        return False, lines
+
+    for text in removed:
+        match = README_ENTRY.match(text)
+        if not match:
+            fail(f"Only resource lines may be removed: `{safe(text)}`")
+            continue
+        broken, detail = confirm_fn(match["url"])
+        if broken:
+            lines.append(f"- ✅ **{safe(match['name'], 60)}** — confirmed dead ({detail})")
+        else:
+            fail(f"**{safe(match['name'], 60)}** — could not confirm that the link is dead ({detail})")
     return state["ok"], lines
 
 

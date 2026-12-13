@@ -2,6 +2,7 @@
 """Validate link-suggestion issues and add accepted resources to the README."""
 
 import difflib
+import hashlib
 import json
 import os
 import re
@@ -9,11 +10,26 @@ import subprocess
 import sys
 from urllib.parse import urlparse
 
-from pr_check import analyze, check_host, norm, reach
+from pr_check import (
+    README_ENTRY,
+    analyze,
+    check_host,
+    confirm_broken,
+    final_host,
+    norm,
+    norm_host,
+    reach,
+)
 
 
 MARKER = "<!-- awesome-links-issue-bot -->"
+STATE_MARK = re.compile(r"<!-- state:([a-z-]+) hash:([0-9a-f]+) -->")
+# States after which an unchanged issue is never processed again by the sweep.
+FINISHED_STATES = {"pr", "blocked", "ignored", "done"}
 RESOURCE_LABEL = "new resource"
+BROKEN_LINK_LABEL = "broken link"
+ISSUE_PR_MARKER = "<!-- awesome-links-issue-pr:{number} -->"
+REMOVAL_MARKER = "<!-- awesome-links-removal -->"
 MAX_LINKS = 10
 CATEGORY_SECTIONS = {
     "ai": "ai",
@@ -53,29 +69,69 @@ CATEGORY_RULES = (
 )
 
 
-def gh(*args, input_text=None):
+class ApiError(RuntimeError):
+    """A failed `gh` call. `status` is the HTTP status when GitHub answered."""
+
+    def __init__(self, message, status=None):
+        super().__init__(message)
+        self.status = status
+
+
+def dry_run():
+    """With DRY_RUN=1 nothing is written to GitHub or git; reads still work."""
+    return os.environ.get("DRY_RUN", "").strip().lower() in {"1", "true", "yes"}
+
+
+def gh(*args, input_text=None, token=None):
+    env = os.environ.copy()
+    if token:
+        env["GH_TOKEN"] = token
     result = subprocess.run(
         ["gh", *args],
         input=input_text,
         capture_output=True,
         text=True,
         check=False,
+        env=env,
     )
     if result.returncode:
         detail = result.stderr.strip() or result.stdout.strip()
-        raise RuntimeError(f"gh {' '.join(args[:3])} failed: {detail}")
+        status = re.search(r"HTTP (\d{3})", detail)
+        raise ApiError(
+            f"gh {' '.join(args[:3])} failed: {detail}",
+            int(status.group(1)) if status else None,
+        )
     return result.stdout
 
 
-def gh_api(path, method="GET", payload=None):
+def gh_api(path, method="GET", payload=None, token=None):
+    if method != "GET" and dry_run():
+        extra = f" {json.dumps(payload)}" if payload is not None else ""
+        print(f"[dry run] {method} {path}{extra}")
+        return {}
     args = ["api", path]
     if method != "GET":
         args.extend(["--method", method])
     if payload is not None:
         args.extend(["--input", "-"])
-        return json.loads(gh(*args, input_text=json.dumps(payload)))
-    output = gh(*args)
+        return json.loads(gh(*args, input_text=json.dumps(payload), token=token))
+    output = gh(*args, token=token)
     return json.loads(output) if output.strip() else None
+
+
+def gh_pages(path):
+    """Return every item of a paginated list endpoint."""
+    output = gh("api", path, "--paginate", "--jq", ".[] | tojson")
+    return [json.loads(line) for line in output.splitlines() if line.strip()]
+
+
+def trusted_logins():
+    """Accounts whose bot comments are believed; anyone can paste a marker."""
+    return {
+        "github-actions[bot]",
+        os.environ.get("BOT_LOGIN", "").strip(),
+        os.environ.get("OWNER_LOGIN", "").strip(),
+    } - {""}
 
 
 def issue_fields(body):
@@ -304,13 +360,13 @@ def add_resources(readme, resources):
     return updated, additions
 
 
-def gh_label_name(labels, name):
+def gh_label_name(labels, name, color="2da44e", description="Automated link suggestion"):
     if any(label["name"].casefold() == name.casefold() for label in labels):
         return
     gh_api(
         f"repos/{os.environ['REPO']}/labels",
         "POST",
-        {"name": name, "color": "2da44e", "description": "Automated link suggestion"},
+        {"name": name, "color": color, "description": description},
     )
 
 
@@ -332,8 +388,21 @@ def add_issue_label(issue_number, label):
     )
 
 
-def comment(issue_number, text):
-    body = f"{MARKER}\n{text}"
+def content_digest(issue):
+    """Fingerprint of what the submitter wrote, so an edit is processed again."""
+    text = f"{issue.get('title') or ''}\n{issue.get('body') or ''}"
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+
+
+def bot_state(previous):
+    """Return (state, digest) recorded in the bot's last comment, or (None, None)."""
+    match = STATE_MARK.search(previous.get("body", "")) if previous else None
+    return (match.group(1), match.group(2)) if match else (None, None)
+
+
+def comment(issue_number, text, state=None, digest=None):
+    marks = f"\n<!-- state:{state} hash:{digest} -->" if state else ""
+    body = f"{MARKER}{marks}\n{text}"
     previous = last_bot_comment(issue_number)
     if previous:
         gh_api(
@@ -350,11 +419,17 @@ def comment(issue_number, text):
 
 
 def last_bot_comment(issue_number):
-    comments = gh_api(
-        f"repos/{os.environ['REPO']}/issues/{issue_number}/comments"
+    comments = gh_pages(
+        f"repos/{os.environ['REPO']}/issues/{issue_number}/comments?per_page=100"
     )
+    trusted = trusted_logins()
     return next(
-        (item for item in reversed(comments) if MARKER in item.get("body", "")),
+        (
+            item
+            for item in reversed(comments)
+            if MARKER in item.get("body", "")
+            and (item.get("user") or {}).get("login") in trusted
+        ),
         None,
     )
 
@@ -378,19 +453,25 @@ def validate_resources(readme, updated_readme, reach_fn=reach, resolve_fn=check_
 
 
 def existing_issue_pull_request(issue_number):
-    repo = os.environ["REPO"]
-    marker = f"<!-- awesome-links-issue-pr:{issue_number} -->"
-    output = gh(
-        "api",
-        f"repos/{repo}/pulls?state=open&per_page=100",
-        "--paginate",
-        "--jq",
-        f'.[] | select((.body // "") | contains("{marker}")) | .html_url',
-    )
-    return output.strip().splitlines()[0] if output.strip() else None
+    """URL of the open bot pull request for this issue. Only the maintainer's
+    account counts: anyone else could paste the marker to block an issue."""
+    owner = os.environ.get("OWNER_LOGIN", "").casefold()
+    marker = ISSUE_PR_MARKER.format(number=issue_number)
+    for pull in gh_pages(f"repos/{os.environ['REPO']}/pulls?state=open&per_page=100"):
+        if (
+            marker in (pull.get("body") or "")
+            and (pull.get("user") or {}).get("login", "").casefold() == owner
+        ):
+            return pull["html_url"]
+    return None
 
 
 def run_command(args, env=None):
+    if dry_run():
+        print(f"[dry run] {' '.join(args)}")
+        if args[:3] == ["gh", "pr", "create"]:
+            return f"https://github.com/{os.environ['REPO']}/pull/0"
+        return ""
     result = subprocess.run(args, capture_output=True, text=True, check=False, env=env)
     if result.returncode:
         detail = result.stderr.strip() or result.stdout.strip()
@@ -398,13 +479,21 @@ def run_command(args, env=None):
     return result.stdout.strip()
 
 
-def create_issue_pull_request(issue_number, updated_readme):
+def sync_base():
+    """Point the working tree at the newest main, discarding earlier bot work."""
+    run_command(["git", "fetch", "--no-tags", "origin", "main"])
+    run_command(["git", "checkout", "--detach", "origin/main"])
+    run_command(["git", "reset", "--hard", "origin/main"])
+
+
+def create_issue_pull_request(issue_number, updated_readme, removal=False):
     repo = os.environ["REPO"]
     run_id = os.environ.get("GITHUB_RUN_ID", "manual")
     attempt = os.environ.get("GITHUB_RUN_ATTEMPT", "1")
     branch = f"issue-bot/{issue_number}-{run_id}-{attempt}"
-    with open("README.md", "w", encoding="utf-8") as file:
-        file.write(updated_readme)
+    if not dry_run():
+        with open("README.md", "w", encoding="utf-8") as file:
+            file.write(updated_readme)
 
     run_command(["git", "checkout", "-b", branch])
     run_command(["git", "config", "user.name", "github-actions[bot]"])
@@ -417,18 +506,28 @@ def create_issue_pull_request(issue_number, updated_readme):
         ]
     )
     run_command(["git", "add", "--", "README.md"])
-    run_command(
-        ["git", "commit", "-m", f"docs: add resources from issue #{issue_number}"]
-    )
+    if removal:
+        title = f"Remove broken link from issue #{issue_number}"
+        commit_message = f"docs: remove broken links from issue #{issue_number}"
+        body = (
+            f"{ISSUE_PR_MARKER.format(number=issue_number)}\n{REMOVAL_MARKER}\n"
+            f"Closes #{issue_number}\n\n"
+            "Automated removal of a link that was reported broken and confirmed "
+            "dead. This pull request will be validated before merging."
+        )
+    else:
+        title = f"Add resources from issue #{issue_number}"
+        commit_message = f"docs: add resources from issue #{issue_number}"
+        body = (
+            f"{ISSUE_PR_MARKER.format(number=issue_number)}\n"
+            f"Closes #{issue_number}\n\n"
+            "Automated link suggestion. This pull request will be validated before merging."
+        )
+    run_command(["git", "commit", "-m", commit_message])
     run_command(["git", "push", "origin", branch])
 
     env = os.environ.copy()
     env["GH_TOKEN"] = os.environ["PULL_REQUEST_TOKEN"]
-    body = (
-        f"<!-- awesome-links-issue-pr:{issue_number} -->\n"
-        f"Closes #{issue_number}\n\n"
-        "Automated link suggestion. This pull request will be validated before merging."
-    )
     return run_command(
         [
             "gh",
@@ -441,7 +540,7 @@ def create_issue_pull_request(issue_number, updated_readme):
             "--head",
             branch,
             "--title",
-            f"Add resources from issue #{issue_number}",
+            title,
             "--body",
             body,
         ],
@@ -449,22 +548,150 @@ def create_issue_pull_request(issue_number, updated_readme):
     )
 
 
-def close_issue(issue_number):
+def pull_number(url):
+    """Pull request number from the URL printed by `gh pr create`."""
+    match = re.search(r"/pull/(\d+)\s*$", url or "")
+    return int(match.group(1)) if match else None
+
+
+def close_issue(issue_number, reason="completed"):
     gh_api(
         f"repos/{os.environ['REPO']}/issues/{issue_number}",
         "PATCH",
-        {"state": "closed", "state_reason": "completed"},
+        {"state": "closed", "state_reason": reason},
     )
 
 
-def main():
+def remove_links(readme, urls):
+    """Return (updated README, removed lines) without the entries pointing at `urls`."""
+    keys = {norm(url) for url in urls}
+    kept, removed = [], []
+    for line in readme.splitlines():
+        match = README_ENTRY.match(line)
+        if match and norm(match["url"]) in keys:
+            removed.append(line)
+        else:
+            kept.append(line)
+    updated = "\n".join(kept) + ("\n" if readme.endswith("\n") else "")
+    return updated, removed
+
+
+def readme_urls_matching(readme, url):
+    """README link URLs that are the reported URL (scheme, www and trailing slash ignored)."""
+    return [
+        match["url"]
+        for line in readme.splitlines()
+        if (match := README_ENTRY.match(line)) and norm(match["url"]) == norm(url)
+    ]
+
+
+def process_broken_link(issue, owner, digest, confirm_fn=None, redirect_fn=None):
+    """Verify a broken-link report; remove the link only when it is provably dead."""
+    confirm_fn = confirm_fn or confirm_broken
+    redirect_fn = redirect_fn or final_host
+    number = issue["number"]
+    prefix = f"Assigned to @{owner} and labeled **{BROKEN_LINK_LABEL}**. "
+    gh_label_name(
+        gh_api(f"repos/{os.environ['REPO']}/labels?per_page=100"),
+        BROKEN_LINK_LABEL,
+        color="d73a4a",
+        description="Reported broken link",
+    )
+    add_issue_label(number, BROKEN_LINK_LABEL)
+
+    def leave_open(reason):
+        comment(
+            number,
+            f"{prefix}{reason} The issue is still open for maintainer review.",
+            state="blocked",
+            digest=digest,
+        )
+        return None
+
+    fields = issue_fields(issue.get("body") or "")
+    urls = [
+        url
+        for field in field_values(fields, "broken url", "resource url", "url")
+        for url in urls_in(field)
+    ]
+    if len(urls) != 1:
+        return leave_open("Please report exactly one broken URL per issue.")
+    with open("README.md", encoding="utf-8") as file:
+        readme = file.read()
+    listed = readme_urls_matching(readme, urls[0])
+    if not listed:
+        return leave_open(
+            "That URL is not listed in the README (it may already have been "
+            "changed or removed), so there is nothing for me to edit."
+        )
+
+    broken, detail = confirm_fn(listed[0])
+    if broken:
+        existing_pr = existing_issue_pull_request(number)
+        if existing_pr:
+            comment(
+                number,
+                f"{prefix}The link is dead ({detail}). A pull request that "
+                f"removes it is already open: {existing_pr}",
+                state="pr",
+                digest=digest,
+            )
+            return None
+        updated, removed = remove_links(readme, listed)
+        if not removed:
+            return leave_open("I could not find the README line to remove.")
+        pull_request = create_issue_pull_request(str(number), updated, removal=True)
+        comment(
+            number,
+            f"{prefix}I confirmed that the link is dead ({detail}) and opened a "
+            f"pull request that removes it: {pull_request}. It is validated "
+            "again before it is squash-merged, which closes this issue.",
+            state="pr",
+            digest=digest,
+        )
+        print(f"Opened {pull_request} removing a dead link for issue #{number}.")
+        return pull_number(pull_request)
+
+    if re.match(r"HTTP 2\d\d(?!.*(?:blocks|not readable))", detail):
+        landed_on = redirect_fn(listed[0])
+        original = norm_host(urlparse(listed[0]).hostname or "")
+        if landed_on and landed_on != original:
+            return leave_open(
+                f"The link redirects to a different site (`{landed_on}`), so "
+                "the maintainer has to decide whether to update it."
+            )
+        comment(
+            number,
+            f"{prefix}I checked the link just now and it works ({detail}), so "
+            "I did not change the README. If it is still broken for you (for "
+            "example only in your region), please reopen this issue and "
+            "describe what you see.",
+            state="done",
+            digest=digest,
+        )
+        close_issue(number, "not_planned")
+        return None
+    return leave_open(
+        f"I could not confirm that the link is dead ({detail}), and I only "
+        "remove links that are provably gone."
+    )
+
+
+def process_issue(issue_number, force=False):
+    """Handle one open issue. Return the number of a pull request the bot opened."""
     repo = os.environ["REPO"]
-    issue_number = os.environ["ISSUE_NUMBER"]
     owner = os.environ["OWNER_LOGIN"]
     issue = gh_api(f"repos/{repo}/issues/{issue_number}")
     if issue.get("state") != "open" or "pull_request" in issue:
         print(f"Issue #{issue_number} is not an open issue; nothing to do.")
-        return
+        return None
+
+    digest = content_digest(issue)
+    if not force:
+        state, handled_digest = bot_state(last_bot_comment(issue["number"]))
+        if state in FINISHED_STATES and handled_digest == digest:
+            print(f"Issue #{issue_number} is unchanged since the bot handled it ({state}).")
+            return None
 
     ensure_issue_assigned(issue, owner)
     title = issue.get("title", "")
@@ -476,19 +703,29 @@ def main():
             and field_values(fields, "resource url", "resource urls")
         )
     )
+    is_broken_report = not is_suggestion and (
+        title.casefold().startswith("broken link:")
+        or field_values(fields, "broken url")
+    )
+    if is_broken_report:
+        return process_broken_link(issue, owner, digest)
     if not is_suggestion:
         comment(
             issue["number"],
-            f"Assigned to @{owner}. I only process link suggestions, so I have "
-            "not changed this issue. The maintainer will review it.",
+            f"Assigned to @{owner}. I only process link suggestions and "
+            "broken-link reports, so I have not changed this issue. The "
+            "maintainer will review it.",
+            state="ignored",
+            digest=digest,
         )
-        return
+        return None
 
     gh_label_name(
         gh_api(f"repos/{repo}/labels?per_page=100"),
         RESOURCE_LABEL,
     )
     add_issue_label(issue["number"], RESOURCE_LABEL)
+    prefix = f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
 
     try:
         resources = parse_resources(issue)
@@ -497,59 +734,75 @@ def main():
         updated_readme, additions = add_resources(readme, resources)
         if not additions:
             previous = last_bot_comment(issue["number"])
-            if previous and "README was updated by this issue" in previous["body"]:
-                close_issue(issue_number)
+            if bot_state(previous)[0] == "pr" or (
+                previous and "README was updated by this issue" in previous["body"]
+            ):
                 comment(
                     issue["number"],
-                    f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
-                    "The resource was already added to the README by this issue; "
-                    "closing it as completed.",
+                    f"{prefix}The resource was added to the README by the "
+                    "automated pull request; closing as completed.",
+                    state="done",
+                    digest=digest,
                 )
-                return
+                close_issue(issue_number)
+                return None
             comment(
                 issue["number"],
-                f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
-                "All suggested URLs are already in the README, so I did not "
-                "make changes or close the issue. The maintainer can review it.",
+                f"{prefix}All suggested URLs are already in the README, so "
+                "there is nothing to add. Closing as a duplicate.",
+                state="done",
+                digest=digest,
             )
-            return
+            close_issue(issue_number, "not_planned")
+            return None
         existing_pr = existing_issue_pull_request(issue_number)
         if existing_pr:
             comment(
                 issue["number"],
-                f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
-                f"An automated pull request is already open for this suggestion: {existing_pr}",
+                f"{prefix}An automated pull request is already open for this "
+                f"suggestion: {existing_pr}",
+                state="pr",
+                digest=digest,
             )
-            return
+            return None
         valid, findings = validate_resources(readme, updated_readme)
         if not valid:
             details = "\n".join(findings)
             comment(
                 issue["number"],
-                f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
-                "I could not safely add this suggestion automatically, so I "
-                f"left the issue open for your review:\n\n{details}",
+                f"{prefix}I could not safely add this suggestion automatically, "
+                f"so I left the issue open for your review:\n\n{details}",
+                state="blocked",
+                digest=digest,
             )
-            return
+            return None
         pull_request = create_issue_pull_request(issue_number, updated_readme)
         comment(
             issue["number"],
-            f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
-            f"I opened an automated pull request for this suggestion: {pull_request}. "
-            "The existing pull request checks will validate it before it is merged. "
-            "This issue will close automatically when the pull request is merged.",
+            f"{prefix}I opened an automated pull request for this suggestion: "
+            f"{pull_request}. It is validated again before it is squash-merged, "
+            "which closes this issue automatically.",
+            state="pr",
+            digest=digest,
         )
         print(f"Opened {pull_request} for issue #{issue_number}.")
-        return
+        return pull_number(pull_request)
+    except ApiError:
+        raise  # GitHub itself failed: retry on the next run instead of giving up
     except (OSError, RuntimeError, ValueError, subprocess.CalledProcessError) as error:
-        message = (
-            f"Assigned to @{owner} and labeled **{RESOURCE_LABEL}**. "
-            f"I could not safely prepare this link suggestion automatically: {error} "
-            "The issue is still open for maintainer review."
+        comment(
+            issue["number"],
+            f"{prefix}I could not safely prepare this link suggestion "
+            f"automatically: {error} The issue is still open for maintainer review.",
+            state="blocked",
+            digest=digest,
         )
-        comment(issue["number"], message)
         print(f"Could not process issue #{issue_number}: {error}", file=sys.stderr)
-        return
+        return None
+
+
+def main():
+    process_issue(os.environ["ISSUE_NUMBER"], force=True)
 
 
 if __name__ == "__main__":
