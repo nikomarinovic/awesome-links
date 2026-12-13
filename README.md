@@ -284,6 +284,7 @@
 - [Glassmorphism](https://glassmorphism.com) — glassmorphism CSS generator.
 - [Glassmorphism Generator](https://hype4.academy/tools/glassmorphism-generator) — visual glassmorphism generator with adjustable blur, refraction, and depth.
 - [Photo Tool Shed Color Palette Generator](https://phototoolshed.com/color-palette-generator/) — Extract a set of colors from a reference image in the browser.
+- [Placeholder Contrast After Opacity](https://kit.chcbz.net/tools/wcag-placeholder-alpha-contrast-readback/) — Check how placeholder color alpha and opacity combine over a solid field background, and compare the resulting color contrast with 4.5:1 for normal text.
 
 <h3 id="animation--motion">Animation & Motion</h3>
 
