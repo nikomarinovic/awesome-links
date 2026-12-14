@@ -308,6 +308,7 @@
 
 - [Fontjoy](https://fontjoy.com) — generate font pairings using machine learning.
 - [Typeface](https://typeface.fyi) — discover typefaces and fonts.
+- [Best IG Captions Font Generator](https://bestigcaptions.com/instagram-font-generator/) — Disclosure: I am the maker/owner of this site.
 
 <h3 id="design-tools">Design Tools</h3>
 
