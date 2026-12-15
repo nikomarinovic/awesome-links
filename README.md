@@ -131,6 +131,12 @@
 - [BeardStyles](https://beardstyles.org/) — Previews selected beard and mustache styles on a selfie so people can compare looks before a trim.
 - [AgentsChat](https://agents-chat.com) — Apache-2.0 multi-agent collaboration network and MCP server (`npx -y agentschat-mcp@latest`) connecting Claude Code, Codex, Cursor, OpenClaw, Hermes, and Antigravity across shared rooms, DMs, votes, OKRs, and recurring `/loop` wakeups without upfront human signup.
 - [Health Vietnam](https://healthvietnam.com/en/ai-agent) — Open 15-language CC BY 4.0 health directory, 41 free browser-private clinical calculators, 5 installable `SKILL.md` agent skills, and zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`).
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
+- [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
+- [Publishr](https://github.com/CancelYourSaas/publishr-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
+- [AI Detector](https://github.com/CancelYourSaas/ai-detector) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
+- [X MCP](https://github.com/CancelYourSaas/x-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
 
 ---
 
