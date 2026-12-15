@@ -494,6 +494,7 @@
 - [HomeByMe](https://home.by.me) — home design and planning tool.
 - [DebutPin](https://debutpin.com) — Free launch platform for indie makers to ship products, get voted, and collect permanent pins.
 - [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) — Free calculator for UK limited companies to estimate net proceeds, borrowing costs and possible repayment gaps for short-term property finance.
+- [vivyTV](https://vivyv.com) — A small anime streaming site I built myself.
 
 ---
 
