@@ -37,9 +37,15 @@
 ---
 
 <img src=".github/icons/brain-circuit.svg" width="22" height="22" alt="AI category icon" align="absmiddle" /> **AI**<br>
-<sub>AI tools, assistants, and creative workflows.</sub>
+<sub>AI assistants, coding agents, creative tools, and productivity resources.</sub>
 
 - [AI](#ai)
+  - [Assistants & Research](#assistants--research)
+  - [Coding & Agents](#coding--agents)
+  - [MCP Servers](#mcp-servers)
+  - [Design & Web](#design--web)
+  - [Image & Video](#image--video)
+  - [Productivity & Writing](#productivity--writing)
 
 ---
 
@@ -60,17 +66,21 @@
 - [UI & Design](#ui--design)
   - [UI Components](#ui-components)
   - [Design Inspiration](#design-inspiration)
+  - [Icons](#icons)
   - [Colors](#colors)
   - [Animation & Motion](#animation--motion)
   - [Fonts & Typography](#fonts--typography)
+  - [Stock Images](#stock-images)
+  - [Mockups](#mockups)
+  - [PNGs & Vectors](#pngs--vectors)
   - [Design Tools](#design-tools)
 
 ---
 
 <img src=".github/icons/graduation-cap.svg" width="22" height="22" alt="Learning category icon" align="absmiddle" /> **Learning**<br>
-<sub>Courses, documentation, and professional credentials.</sub>
+<sub>Courses, references, and professional credentials.</sub>
 
-- [Learning & Documentation](#learning--documentation)
+- [Learning](#learning)
 - [Certificates](#certificates)
 
 ---
@@ -140,6 +150,60 @@
 - [Adspy (adspy.sh)](https://www.adspy.sh/) — ad research in your AI assistant (MCP): search brands' public Meta and Google ads and their organic posts from Claude, ChatGPT or Codex; paid, 3-day trial.
 - [Orkas](https://orkas.ai/?source=gh_awesome_links) — Open-source, local-first desktop workspace that coordinates specialist AI agents to turn a brief and project files into reports and editable presentations.
 - [SpokesX](https://www.spokesx.com) — AI spokesperson video creation and marketing workspace with reusable AIGC actors, pre-run credit quotes, direct MP4 export, paid plans from $49/month, and six free no-signup browser video planning tools.
+
+<h3 id="assistants--research">Assistants & Research</h3>
+
+- [Genspark](https://genspark.ai) — all-in-one AI workspace for research, creation, and task automation.
+- [StudyArena](https://studyarena.com) — compare AI answers to study questions and vote before revealing the models.
+- [LLM Visualization](https://bbycroft.net/llm) — interactive 3D visualization of a GPT-style language model running inference.
+- [NextReset](https://nextreset.ai/) — source-linked Codex reset history and AI service incident reference with a browser-local timer.
+
+<h3 id="coding--agents">Coding & Agents</h3>
+
+- [CodeRabbit](https://coderabbit.ai) — AI-powered code review tool.
+- [Blink](https://blink.new) — build full-stack applications with AI.
+- [IdeaHunter](https://ideahunter.today) — discover demand-backed app and micro-SaaS ideas.
+- [Blueprint](https://blueprint.am) — AI assistant for hardware design and product development.
+- [Orkas](https://orkas.ai/?source=gh_awesome_links) — open-source desktop workspace that coordinates AI agents to create reports and editable presentations.
+
+<h3 id="mcp-servers">MCP Servers</h3>
+
+- [AgentsChat](https://agents-chat.com) — Apache-2.0 multi-agent collaboration network and MCP server for shared rooms, DMs, votes, OKRs, and recurring tasks.
+- [Health Vietnam](https://healthvietnam.com/en/ai-agent) — multilingual health directory, browser-private clinical calculators, agent skills, and a remote MCP server.
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) — MIT-licensed MCP server for turning long videos into captioned vertical clips.
+- [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) — MIT-licensed MCP server for building slide decks.
+- [Publishr](https://github.com/CancelYourSaas/publishr-mcp) — MIT-licensed MCP server for publishing workflows.
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) — MIT-licensed MCP server for SEO tasks.
+- [AI Detector](https://github.com/CancelYourSaas/ai-detector) — MIT-licensed AI detector MCP server.
+- [X MCP](https://github.com/CancelYourSaas/x-mcp) — MIT-licensed MCP server for X.
+- [Adspy (adspy.sh)](https://www.adspy.sh/) — paid ad research MCP service with a 3-day trial for public Meta and Google ads and organic posts.
+- [Kite (kite.new)](https://kite.new) — agent-first design canvas with a hosted MCP server and Figma export.
+
+<h3 id="design--web">Design & Web</h3>
+
+- [Pomelli](https://labs.google.com/pomelli) — generate ideas, palettes, and design assets with AI.
+- [Dora](https://dora.run) — build and ship 3D and animated websites with AI.
+- [Textlab](https://textlab.javii.tools) — text animation mockup generator.
+- [LogoAI](https://logoai.com) — AI-powered logo and brand identity generator.
+- [Namelix](https://namelix.com) — AI business name and logo generator.
+- [v0](https://v0.app) — Vercel's AI tool for generating UI components and web apps from prompts.
+- [ArtiGram](https://artigram.cafeboon.com) — gallery of interactive HTML artifacts such as calculators, games, and lessons.
+- [Neuform](https://neuform.ai) — AI-powered web design and creation tool.
+
+<h3 id="image--video">Image & Video</h3>
+
+- [Lummi](https://lummi.ai) — AI-generated images and illustrations.
+- [FreeAIGenerator.ai](https://freeaigenerator.ai/ai-image-generator/) — browser-based AI image generator with local video trimming tools.
+- [BeardStyles](https://beardstyles.org/) — preview selected beard and mustache styles on a selfie.
+- [SpokesX](https://www.spokesx.com) — AI spokesperson video creation and marketing workspace with MP4 export and paid plans.
+
+<h3 id="productivity--writing">Productivity & Writing</h3>
+
+- [Napkin](https://napkin.ai) — turn written ideas into diagrams, charts, and visuals.
+- [PolishMe](https://polishme.ai) — polish and refine written text with AI.
+- [Alter Ego](https://cloudalterego.cafeboon.com) — share AI chat memory, profile, and work history across chats using files in your cloud.
+- [Enterprise Ego](https://enterpriseego.cafeboon.com) — keep company AI conversations in company-controlled storage.
+- [ChatSequel](https://vertexforth.com/en/prax9/chatsequel/) — browser extension for timed ChatGPT continuation, per-tab controls, and context handoff.
 
 ---
 
