@@ -502,6 +502,7 @@
 - [HomeByMe](https://home.by.me) — home design and planning tool.
 - [DebutPin](https://debutpin.com) — Free launch platform for indie makers to ship products, get voted, and collect permanent pins.
 - [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) — Free calculator for UK limited companies to estimate net proceeds, borrowing costs and possible repayment gaps for short-term property finance.
+- [WoodCutCalc](https://woodcutcalc.com) — Free browser-based cut list calculator for 4x8 plywood, MDF, and sheet goods with blade kerf, grain lock, and printable PDF part labels.
 - [vivyTV](https://vivyv.com) — A small anime streaming site I built myself.
 
 ---
