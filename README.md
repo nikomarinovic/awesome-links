@@ -616,6 +616,7 @@
   <a href="https://github.com/songwenlei"><img src=".github/avatars/songwenlei.svg" width="64" height="64" alt="songwenlei" title="songwenlei" /></a>
   <a href="https://github.com/swswordholy-tech"><img src=".github/avatars/swswordholy-tech.svg" width="64" height="64" alt="swswordholy-tech" title="swswordholy-tech" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
+  <a href="https://github.com/sternzeichenrechner"><img src=".github/avatars/sternzeichenrechner.svg" width="64" height="64" alt="sternzeichenrechner" title="sternzeichenrechner" /></a>
   <a href="https://github.com/BlueSkyID666"><img src=".github/avatars/BlueSkyID666.svg" width="64" height="64" alt="BlueSkyID666" title="BlueSkyID666" /></a>
   <a href="https://github.com/CJinTheLoop"><img src=".github/avatars/CJinTheLoop.svg" width="64" height="64" alt="CJinTheLoop" title="CJinTheLoop" /></a>
   <a href="https://github.com/khk11030808-cmd"><img src=".github/avatars/khk11030808-cmd.svg" width="64" height="64" alt="khk11030808-cmd" title="khk11030808-cmd" /></a>
