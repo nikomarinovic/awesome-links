@@ -569,6 +569,7 @@
 - [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) — Free calculator for UK limited companies to estimate net proceeds, borrowing costs and possible repayment gaps for short-term property finance.
 - [WoodCutCalc](https://woodcutcalc.com) — Free browser-based cut list calculator for 4x8 plywood, MDF, and sheet goods with blade kerf, grain lock, and printable PDF part labels.
 - [vivyTV](https://vivyv.com) — A small anime streaming site I built myself.
+- [Sternzeichenrechner Daten](https://sternzeichenrechner.de/daten) — Open CSV files on births per day in Germany 2014 to 2025, full moon dates, retrograde periods and the solar eclipse of 2 August 2027.
 
 ---
 
