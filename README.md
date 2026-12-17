@@ -138,6 +138,7 @@
 - [AI Detector](https://github.com/CancelYourSaas/ai-detector) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
 - [X MCP](https://github.com/CancelYourSaas/x-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
 - [Adspy (adspy.sh)](https://www.adspy.sh/) — ad research in your AI assistant (MCP): search brands' public Meta and Google ads and their organic posts from Claude, ChatGPT or Codex; paid, 3-day trial.
+- [Orkas](https://orkas.ai/?source=gh_awesome_links) — Open-source, local-first desktop workspace that coordinates specialist AI agents to turn a brief and project files into reports and editable presentations.
 
 ---
 
