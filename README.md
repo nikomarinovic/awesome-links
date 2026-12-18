@@ -128,6 +128,7 @@
 - [LogoAI](https://logoai.com) — AI-powered logo and brand identity generator.
 - [Namelix](https://namelix.com) — AI business name and logo generator.
 - [Genspark](https://genspark.ai) — all-in-one AI workspace that combines multiple models and tools to research, create, and automate tasks.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) — Ask marketing performance questions, visualize connected advertising and analytics data, and schedule reports from an Improvado workspace.
 - [PolishMe](https://polishme.ai) — AI tool for polishing and refining written text.
 - [v0](https://v0.app) — Vercel's AI tool for generating UI components and web apps from prompts.
 - [LLM Visualization](https://bbycroft.net/llm) — interactive 3D visualization of a GPT-style LLM running inference.
