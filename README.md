@@ -400,6 +400,7 @@
 - [3dicons](https://3dicons.co) — beautifully crafted, open-source 3D icons for design projects.
 - [SvgAPI](https://svgapi.com) — large collection of free SVG icons.
 - [Brand Bird](https://brandbird.app) — create visuals for branding and social media.
+- [SnapShrink](https://snapshrink-tools.pages.dev) — free browser-only image toolkit with 186 tools for compression, conversion, resizing, Crop Focus (Center/Top/Bottom) and social media sizes; files never leave your device.
 - [Unicorn Studio](https://unicorn.studio) — create WebGL motion and interactions without code.
 - [unDraw](https://undraw.co) — open-source illustrations for any idea, customizable colors.
 - [Icon Kitchen](https://icon.kitchen) — generate app icons for iOS, Android, and web.
