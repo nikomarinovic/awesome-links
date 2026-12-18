@@ -399,6 +399,7 @@
 - [Unicorn Studio](https://unicorn.studio) — create WebGL motion and interactions without code.
 - [unDraw](https://undraw.co) — open-source illustrations for any idea, customizable colors.
 - [Icon Kitchen](https://icon.kitchen) — generate app icons for iOS, Android, and web.
+- [WarpImage SVG textPath Generator](https://warpimage.com/dev/textpath-generator) — preview text on arcs, circles or waves and copy editable inline SVG.
 - [Kite (kite.new)](https://kite.new) — agent-first design tool where AI agents and your team design on one canvas, with a hosted MCP server and copy to Figma.
 
 ---
