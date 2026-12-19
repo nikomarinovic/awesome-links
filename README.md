@@ -151,6 +151,7 @@
 - [Adspy (adspy.sh)](https://www.adspy.sh/) — ad research in your AI assistant (MCP): search brands' public Meta and Google ads and their organic posts from Claude, ChatGPT or Codex; paid, 3-day trial.
 - [Orkas](https://orkas.ai/?source=gh_awesome_links) — Open-source, local-first desktop workspace that coordinates specialist AI agents to turn a brief and project files into reports and editable presentations.
 - [SpokesX](https://www.spokesx.com) — AI spokesperson video creation and marketing workspace with reusable AIGC actors, pre-run credit quotes, direct MP4 export, paid plans from $49/month, and six free no-signup browser video planning tools.
+- [WarpNav](https://warpnav.com) — Curated directory of AI tools, open-source projects, and practical software, with plain-language notes on what each tool does and who it is for.
 
 <h3 id="assistants--research">Assistants & Research</h3>
 
