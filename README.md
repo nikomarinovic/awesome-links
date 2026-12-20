@@ -268,6 +268,7 @@
 - [Free LLM API Hub](https://freellmapihub.com/) — open dataset of LLM APIs with free tiers or trial credits, each entry dated and linked to the provider's docs.
 - [TrustComponent VAT Checker API](https://docs.trustcomponent.com/api/tax-validation/) — validate VAT IDs, run batches, and retrieve results from official registries.
 - [FairValid](https://fairvalid.com/) — Email-verification web app and API for checking supplied email addresses and retrieving bulk job results.
+- [NoCert](https://nocert.io/) — monitors public and internal TLS certificates and sends alerts before they expire. Free plan for professional use with 50 active certificates; account required.
 
 <h3 id="maps">Maps</h3>
 
