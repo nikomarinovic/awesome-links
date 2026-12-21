@@ -257,6 +257,13 @@
 - [Hemingway Editor](https://hemingwayapp.com) — web-based writing editor that highlights readability issues and makes copy clearer and more concise.
 - [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — free browser tool to compare iframe, click-to-play facade, and HTML5 video Core Web Vitals payload and export zero-CLS embed code.
 - [IAP Screenshot Check](https://iapscreenshot.com/) — client-side browser tool to verify App Store Connect in-app purchase review screenshot dimensions, PNG/JPEG format, and alpha transparency across 6 Apple platforms without sign-up.
+- [FeuTex Data Table Studio](https://feutex.com/tools/data-table-studio/) — _No response_.
+- [FeuTex File Checksum Report](https://feutex.com/tools/file-checksum-report/) — _No response_.
+- [FeuTex PDF to PNG](https://feutex.com/tools/pdf-to-png/) — _No response_.
+- [FeuTex PDF to WebP](https://feutex.com/tools/pdf-to-webp/) — _No response_.
+- [FeuTex Audio Studio](https://feutex.com/tools/audio-studio/) — _No response_.
+- [FeuTex WAV Bit Depth Converter](https://feutex.com/tools/wav-bit-depth/) — _No response_.
+- [FeuTex Dailymotion Downloader](https://feutex.com/tools/dailymotion-downloader/) — _No response_.
 
 <h3 id="apis--backend">APIs & Backend</h3>
 
