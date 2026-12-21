@@ -122,6 +122,7 @@
 - [Pomelli](https://labs.google.com/pomelli) — generate ideas, palettes, and design assets with AI.
 - [Napkin](https://napkin.ai) — turn written ideas into diagrams, charts, and visuals.
 - [Blueprint](https://blueprint.am) — AI assistant for hardware design and product development.
+- [Seele AI](https://www.seeles.ai/3d-generator) — generate textured 3D game props from sketches with a target polygon count.
 - [Dora](https://dora.run) — build and ship 3D and animated websites with AI.
 - [Textlab](https://textlab.javii.tools) — text animation mockup generator.
 - [Lummi](https://lummi.ai) — AI-generated images and illustrations.
