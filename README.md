@@ -267,6 +267,7 @@
 - [FeuTex Audio Studio](https://feutex.com/tools/audio-studio/) — Trim audio, add fades, normalize peaks and preview the result before exporting a PCM WAV.
 - [FeuTex WAV Bit Depth Converter](https://feutex.com/tools/wav-bit-depth/) — Convert PCM or float32 WAV files to 16-, 24- or 32-bit integer PCM without changing the sample rate.
 - [FeuTex Dailymotion Downloader](https://feutex.com/tools/dailymotion-downloader/) — Save a public Dailymotion video or its audio when you own the media or have permission to download it.
+- [Supplier CSV Checker by 1ndependence](https://onendependence-stock-check.onrender.com/) — A repeated SKU can mean two warehouses or two conflicting counts.
 
 <h3 id="apis--backend">APIs & Backend</h3>
 
