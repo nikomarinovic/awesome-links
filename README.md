@@ -280,6 +280,8 @@
 - [TrustComponent VAT Checker API](https://docs.trustcomponent.com/api/tax-validation/) — validate VAT IDs, run batches, and retrieve results from official registries.
 - [FairValid](https://fairvalid.com/) — Email-verification web app and API for checking supplied email addresses and retrieving bulk job results.
 - [NoCert](https://nocert.io/) — monitors public and internal TLS certificates and sends alerts before they expire. Free plan for professional use with 50 active certificates; account required.
+- [Bitpont hosted MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) — Connect an MCP client over Streamable HTTP to look up token contracts and compare routes.
+- [Bitpont market data API](https://www.bitpont.com/developers/markets/) — Read public onchain market data without an API key and check when each result was observed.
 
 <h3 id="maps">Maps</h3>
 
