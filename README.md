@@ -370,6 +370,7 @@
 - [Design Spells](https://designspells.com) — micro-interactions and small design details.
 - [Toolfolio](https://toolfolio.io) — curated tools and resources for designers.
 - [Spotted in Prod](https://spottedinprod.com/) — A curated collection of mobile apps currently live in production, showcasing real-world app designs and experiences.
+- [Bopbop](https://www.bopbop.toys/) — I built Bopbop as a collection of interactive toys.
 
 <h3 id="colors">Colors</h3>
 
