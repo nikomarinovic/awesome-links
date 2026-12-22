@@ -422,6 +422,7 @@
 - [Icon Kitchen](https://icon.kitchen) — generate app icons for iOS, Android, and web.
 - [WarpImage SVG textPath Generator](https://warpimage.com/dev/textpath-generator) — preview text on arcs, circles or waves and copy editable inline SVG.
 - [Kite (kite.new)](https://kite.new) — agent-first design tool where AI agents and your team design on one canvas, with a hosted MCP server and copy to Figma.
+- [PixelArtHive](https://pixelarthive.com/) — PixelArtHive converts images to pixel art and upscales pixel-art sprites in the browser.
 
 ---
 
