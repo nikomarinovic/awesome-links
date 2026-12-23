@@ -453,6 +453,7 @@
 - [Hacking with Swift](https://www.hackingwithswift.com) — free iOS development courses, including 100 Days of SwiftUI.
 - [Khan Academy](https://khanacademy.org) — free courses, lessons, and practice across math, science, computing, economics, and more.
 - [Desmos](https://desmos.com) — free graphing calculator and interactive math tools.
+- [Resource Planet (资料星球)](https://resources.packscena.com/) — Mandarin learners can search by topic, inspect lesson filenames before opening a cloud drive and save a shortlist in their browser.
 
 ---
 
