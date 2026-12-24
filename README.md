@@ -278,6 +278,7 @@
 
 - [Tally](https://tally.so) — simple form builder for collecting submissions.
 - [Resend](https://resend.com) — email API for developers.
+- [Plandalf](https://plandalf.com) — embeddable checkouts for your own website, with an API and payments through your own Stripe account.
 - [Supabase](https://supabase.com) — open-source backend platform built around PostgreSQL.
 - [REST Countries](https://restcountries.com) — API providing information about countries around the world.
 - [Free LLM API Hub](https://freellmapihub.com/) — open dataset of LLM APIs with free tiers or trial credits, each entry dated and linked to the provider's docs.
