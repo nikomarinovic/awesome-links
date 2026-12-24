@@ -304,6 +304,7 @@
 - [Wokwi](https://wokwi.com) — online electronics simulator for Arduino, ESP32, Raspberry Pi Pico, and more.
 - [Tinkercad](https://tinkercad.com) — browser-based 3D design and electronics platform.
 - [Repple](https://repple.sh) — spaced-repetition flashcards with Markdown/LaTeX support, PDF reading with AI-generated cards, and a REST API/MCP server.
+- [Prism](https://thamaraiselvans2005.github.io/prism/) — Designers can compare a one-line checkout button with a wrapping version, switch between five languages and enlarge the text before choosing a layout.
 
 ---
 
