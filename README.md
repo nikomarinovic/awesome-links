@@ -154,6 +154,7 @@
 - [SpokesX](https://www.spokesx.com) — AI spokesperson video creation and marketing workspace with reusable AIGC actors, pre-run credit quotes, direct MP4 export, paid plans from $49/month, and six free no-signup browser video planning tools.
 - [WarpNav](https://warpnav.com) — Curated directory of AI tools, open-source projects, and practical software, with plain-language notes on what each tool does and who it is for.
 - [Hopscotch](https://hopscotchlabs.ai) - OpenAI-compatible LLM router: one API key for 500+ models from many providers.
+- [QCode](https://qcode.cc) — Independent API service for AI coding tools such as Claude Code and Codex CLI: one key for Anthropic Messages and OpenAI-compatible endpoints, with plans from $9/month and pay-as-you-go packs from $4.
 
 <h3 id="assistants--research">Assistants & Research</h3>
 
