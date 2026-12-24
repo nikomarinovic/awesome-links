@@ -572,6 +572,7 @@
 - **(Not Boring) Habits** — a guilt-free habit tracker focused on repetition, not streaks.
 - **(Not Boring) Vibes** — personalized spatial soundscapes for focus, relaxation, and sleep.
 - [Sidefill](https://sidefill.vercel.app) — iOS Safari extension that widens phone-width pages on the iPhone Duo's outer display while keeping links and buttons tappable. $1.99 one-time purchase. No account or analytics.
+- [DeskBreak (RunLumi / Tini Apps)](https://runlumi.app/apps/deskbreak/) — Free offline desk break reminder and guided seated stretch app for iOS and Android with no account, ads, or in-app purchases.
 
 ---
 
