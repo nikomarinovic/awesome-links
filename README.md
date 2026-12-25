@@ -264,6 +264,7 @@
 - [Hemingway Editor](https://hemingwayapp.com) — web-based writing editor that highlights readability issues and makes copy clearer and more concise.
 - [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — free browser tool to compare iframe, click-to-play facade, and HTML5 video Core Web Vitals payload and export zero-CLS embed code.
 - [SpokesX Video SEO Schema & Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) — free browser tool to validate and generate Schema.org VideoObject JSON-LD, Clip Key Moments, and Google Video XML Sitemaps with ISO 8601 uploadDate timezone checks locally with no signup or upload.
+- [QueryMint](https://querymint.pages.dev) — browser-local Google Search Console CSV analyzer for keyword cannibalization, striking-distance CTR wins, and topic clusters without sign-up or upload.
 - [IAP Screenshot Check](https://iapscreenshot.com/) — client-side browser tool to verify App Store Connect in-app purchase review screenshot dimensions, PNG/JPEG format, and alpha transparency across 6 Apple platforms without sign-up.
 - [FeuTex Data Table Studio](https://feutex.com/tools/data-table-studio/) — Clean CSV, TSV or JSON tables, remove duplicate rows and group totals by column.
 - [FeuTex File Checksum Report](https://feutex.com/tools/file-checksum-report/) — Calculate SHA-256, SHA-384 or SHA-512 hashes for local files and export a checksum manifest.
