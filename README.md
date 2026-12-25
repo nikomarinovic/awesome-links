@@ -381,6 +381,7 @@
 - [Toolfolio](https://toolfolio.io) — curated tools and resources for designers.
 - [Spotted in Prod](https://spottedinprod.com/) — A curated collection of mobile apps currently live in production, showcasing real-world app designs and experiences.
 - [Bopbop](https://www.bopbop.toys/) — I built Bopbop as a collection of interactive toys.
+- [DX Studio Styles](https://dxstudio.dev/styles/) — 752 real-world web design styles as copy-ready DESIGN.md files with colour, typography and radius tokens, plus homepage captures for 24 popular sites.
 
 <h3 id="colors">Colors</h3>
 
