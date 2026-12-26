@@ -276,6 +276,7 @@
 - [FeuTex Dailymotion Downloader](https://feutex.com/tools/dailymotion-downloader/) — Save a public Dailymotion video or its audio when you own the media or have permission to download it.
 - [Supplier CSV Checker by 1ndependence](https://onendependence-stock-check.onrender.com/) — A repeated SKU can mean two warehouses or two conflicting counts.
 - [iOnlineTools JSON Formatter](https://ionlinetools.com/json-formatter) — A developer can paste a compact API response and inspect the formatted JSON locally without installing an extension or creating an account.
+- [Compare Two Lists](https://comparetwolists.net/guides/compare-two-columns-in-excel/) — After a data migration, compare the expected IDs in one spreadsheet column with the IDs exported by the new system.
 
 <h3 id="apis--backend">APIs & Backend</h3>
 
