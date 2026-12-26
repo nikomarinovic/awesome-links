@@ -664,6 +664,7 @@
   <a href="https://github.com/poirot1226"><img src=".github/avatars/poirot1226.svg" width="64" height="64" alt="poirot1226" title="poirot1226" /></a>
   <a href="https://github.com/robpalumbowow"><img src=".github/avatars/robpalumbowow.svg" width="64" height="64" alt="robpalumbowow" title="robpalumbowow" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
+  <a href="https://github.com/muujaa1000-jack"><img src=".github/avatars/muujaa1000-jack.svg" width="64" height="64" alt="muujaa1000-jack" title="muujaa1000-jack" /></a>
   <a href="https://github.com/DavidVoitenko"><img src=".github/avatars/DavidVoitenko.svg" width="64" height="64" alt="DavidVoitenko" title="DavidVoitenko" /></a>
   <a href="https://github.com/aitianzheng"><img src=".github/avatars/aitianzheng.svg" width="64" height="64" alt="aitianzheng" title="aitianzheng" /></a>
   <a href="https://github.com/Lz020316"><img src=".github/avatars/Lz020316.svg" width="64" height="64" alt="Lz020316" title="Lz020316" /></a>
