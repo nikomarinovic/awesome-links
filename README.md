@@ -613,6 +613,7 @@
 - [Sternzeichenrechner Daten](https://sternzeichenrechner.de/daten) — Open CSV files on births per day in Germany 2014 to 2025, full moon dates, retrograde periods and the solar eclipse of 2 August 2027.
 - [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) — free browser tool to convert captions between SubRip SRT and WebVTT, shift timestamps by milliseconds, extract plain-text transcripts, and check WCAG 2.2 audio description pause gaps locally with no signup or upload.
 - [PepeHost](https://pepehost.eu/en/) — Minecraft server hosting in Europe with a Pterodactyl-based panel, plans from €0.99/week and a 7-day free test server.
+- [Mutant Powers](https://mutantpowers.com/compare) — Pick two of 15 X-Men characters to compare their feats side by side, see what each power requires, and find the comic issue behind each example.
 
 ---
 
