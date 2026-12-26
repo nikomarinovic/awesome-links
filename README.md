@@ -685,6 +685,8 @@
   <a href="https://github.com/Hinstein"><img src=".github/avatars/Hinstein.svg" width="64" height="64" alt="Hinstein" title="Hinstein" /></a>
   <a href="https://github.com/lamama9"><img src=".github/avatars/lamama9.svg" width="64" height="64" alt="lamama9" title="lamama9" /></a>
   <a href="https://github.com/SebastiaanBoon"><img src=".github/avatars/SebastiaanBoon.svg" width="64" height="64" alt="SebastiaanBoon" title="SebastiaanBoon" /></a>
+  <a href="https://github.com/al-global-tech"><img src=".github/avatars/al-global-tech.svg" width="64" height="64" alt="al-global-tech" title="al-global-tech" /></a>
+  <a href="https://github.com/dxstudiobiz-oss"><img src=".github/avatars/dxstudiobiz-oss.svg" width="64" height="64" alt="dxstudiobiz-oss" title="dxstudiobiz-oss" /></a>
   <a href="https://github.com/Keplerrrrrrrr"><img src=".github/avatars/Keplerrrrrrrr.svg" width="64" height="64" alt="Keplerrrrrrrr" title="Keplerrrrrrrr" /></a>
   <a href="https://github.com/ZeroLogAdminCH"><img src=".github/avatars/ZeroLogAdminCH.svg" width="64" height="64" alt="ZeroLogAdminCH" title="ZeroLogAdminCH" /></a>
   <a href="https://github.com/streamentry"><img src=".github/avatars/streamentry.svg" width="64" height="64" alt="streamentry" title="streamentry" /></a>
