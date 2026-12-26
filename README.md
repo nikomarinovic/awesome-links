@@ -185,6 +185,7 @@
 - [Kite (kite.new)](https://kite.new) — agent-first design canvas with a hosted MCP server and Figma export.
 - [BulkPublish](https://www.bulkpublish.com) — social media scheduler with a hosted MCP server for drafting, scheduling and publishing posts to 15 networks; free plan available.
 - [Seele MCP](https://www.seeles.ai/mcp) — hosted MCP server for building a game, checking its progress and revising the same project after a playtest.
+- [MartLLM](https://martllm.com/docs/mcp?ref=agent:awesome-links) — hosted MCP server and one API key for AI video, picture, music, speech and chat models, paid per request from prepaid credit.
 
 <h3 id="design--web">Design & Web</h3>
 
