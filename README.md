@@ -155,6 +155,7 @@
 - [WarpNav](https://warpnav.com) — Curated directory of AI tools, open-source projects, and practical software, with plain-language notes on what each tool does and who it is for.
 - [Hopscotch](https://hopscotchlabs.ai) - OpenAI-compatible LLM router: one API key for 500+ models from many providers.
 - [QCode](https://qcode.cc) — Independent API service for AI coding tools such as Claude Code and Codex CLI: one key for Anthropic Messages and OpenAI-compatible endpoints, with plans from $9/month and pay-as-you-go packs from $4.
+- [Shuka Planet (数卡星球) — AI subscription price comparison](https://shukaplanet.com) — Free Chinese-language price comparison for overseas AI subscriptions (ChatGPT Plus, Claude Pro, Gemini, Grok, Cursor): daily public quotes split by delivery type (top-up to your own account vs ready-made accounts vs.
 
 <h3 id="assistants--research">Assistants & Research</h3>
 
