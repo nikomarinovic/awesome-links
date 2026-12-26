@@ -117,6 +117,7 @@
 <br>
 
 - [CodeRabbit](https://coderabbit.ai) — AI-powered code review tool.
+- [Seb AI](https://sebaioffical.lovable.app) — AI chatbot by Seb AI Inc with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1.
 - [Blink](https://blink.new) — build full-stack applications with AI.
 - [IdeaHunter](https://ideahunter.today) — discover demand-backed app and micro-SaaS ideas.
 - [Pomelli](https://labs.google.com/pomelli) — generate ideas, palettes, and design assets with AI.
@@ -166,6 +167,7 @@
 <h3 id="coding--agents">Coding & Agents</h3>
 
 - [CodeRabbit](https://coderabbit.ai) — AI-powered code review tool.
+- [Seb AI](https://sebaioffical.lovable.app) — AI chatbot by Seb AI Inc with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1.
 - [Blink](https://blink.new) — build full-stack applications with AI.
 - [IdeaHunter](https://ideahunter.today) — discover demand-backed app and micro-SaaS ideas.
 - [Blueprint](https://blueprint.am) — AI assistant for hardware design and product development.
