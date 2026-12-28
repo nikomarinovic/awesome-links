@@ -251,6 +251,7 @@
 - [JSON Crack](https://jsoncrack.com) — visualize JSON and YAML as interactive graphs.
 - [BestJSON](https://bestjson.com/) — browser-local JSON formatting, validation, repair previews, and structural comparison without an account.
 - [ZeroLog Pipeline Converter](https://pipeline-converter.zerolog.ch/) — converts CI/CD pipeline files between GitHub Actions, GitLab CI, Jenkins, and other platforms locally in the browser.
+- [Zipline](https://zipline.fast) — runs GitHub Actions jobs on hosted Linux machines, billed by the millisecond, with 12,000 free vCPU-minutes a month.
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) — free browser tool for inspecting JSON, SDK, curl and SSE error output to distinguish authentication, quota, rate-limit and stream failures without API calls or an account.
 - [Efecto](https://efecto.app) — turn images into dither or ASCII art.
 - [ICQR Magic Tree](https://tree.icqr.com) — creative 3D QR code generator.
