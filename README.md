@@ -158,6 +158,7 @@
 - [Shuka Planet (数卡星球) — AI subscription price comparison](https://shukaplanet.com) — Free Chinese-language price comparison for overseas AI subscriptions (ChatGPT Plus, Claude Pro, Gemini, Grok, Cursor): daily public quotes split by delivery type (top-up to your own account vs ready-made accounts vs.
 - [Outrun](https://outrun.to) — prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models.
 - [LobbyClip](https://www.lobbyclip.com/) — Paid browser-based app that turns two photos of friends, couples or pets into short AI duo videos.
+- [AI Crawler Checker](https://staila.app/ai-crawler-checker?utm_source=github-nikomarinovic&utm_medium=github&utm_campaign=staila) — Free browser tool that shows whether robots.txt, a firewall or a noindex tag keeps GPTBot, ClaudeBot and other AI crawlers off a website, and what to fix.
 
 <h3 id="assistants--research">Assistants & Research</h3>
 
