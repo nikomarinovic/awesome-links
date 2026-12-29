@@ -299,6 +299,7 @@
 - [Bitpont hosted MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) — Connect an MCP client over Streamable HTTP to look up token contracts and compare routes.
 - [Bitpont market data API](https://www.bitpont.com/developers/markets/) — Read public onchain market data without an API key and check when each result was observed.
 - [Google Jobs Scraper (Apify)](https://apify.com/johnvc/google-jobs-scraper) — job listings from Google Jobs search results as structured data, with title, company, location, salary and apply links.
+- [SocialScrape](https://socialscrape.dev) — one API for profiles, posts and comments from 29 social platforms, returned in the same JSON shape. Paid, with 100 free credits and no card at sign-up.
 
 <h3 id="maps">Maps</h3>
 
