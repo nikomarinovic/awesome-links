@@ -588,6 +588,7 @@
 - [DeskBreak (RunLumi / Tini Apps)](https://runlumi.app/apps/deskbreak/) — Free offline desk break reminder and guided seated stretch app for iOS and Android with no account, ads, or in-app purchases.
 - [Proxy Workbench](https://proxyworkbench.com/) — Free, open-source VPN and free proxy tools in one app for Windows, macOS, Linux and Android.
 - [Sofia Instagram Character Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) — Check caption length including hashtags before posting to Instagram.
+- [frameyeet](https://frameyeet.com) — Free video editor in the browser that goes through a long gameplay recording or travel vlog, suggests moments for vertical 9:16 shorts, and lets you edit and export them.
 
 ---
 
