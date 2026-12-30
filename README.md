@@ -550,6 +550,7 @@
 - [Kilobat CLI](https://github.com/seifip/kilobat-cli) — A macOS CLI for network diagnostics, DNS troubleshooting, and connectivity analysis.
 - [Badges4\-README\.md\-Profile](https://github.com/alexandresanlim/Badges4-README.md-Profile) — A comprehensive collection of ready\-to\-use badges for GitHub profile READMEs\.
 - [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) — community document management system that scans, organizes, indexes, and archives physical documents.
+- [ZYZHeartbeat](https://github.com/youzhi1701/ZYZHeartbeat) — I'm the author (self-recommendation).
 
 ---
 
