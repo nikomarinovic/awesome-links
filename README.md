@@ -674,6 +674,7 @@
   <a href="https://github.com/leoncar2708"><img src=".github/avatars/leoncar2708.svg" width="64" height="64" alt="leoncar2708" title="leoncar2708" /></a>
   <a href="https://github.com/ethan-cur"><img src=".github/avatars/ethan-cur.svg" width="64" height="64" alt="ethan-cur" title="ethan-cur" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
+  <a href="https://github.com/efancyllc"><img src=".github/avatars/efancyllc.svg" width="64" height="64" alt="efancyllc" title="efancyllc" /></a>
   <a href="https://github.com/jimmysenior"><img src=".github/avatars/jimmysenior.svg" width="64" height="64" alt="jimmysenior" title="jimmysenior" /></a>
   <a href="https://github.com/Zhmenya92"><img src=".github/avatars/Zhmenya92.svg" width="64" height="64" alt="Zhmenya92" title="Zhmenya92" /></a>
   <a href="https://github.com/oleger173"><img src=".github/avatars/oleger173.svg" width="64" height="64" alt="oleger173" title="oleger173" /></a>
