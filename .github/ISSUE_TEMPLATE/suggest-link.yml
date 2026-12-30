@@ -1,7 +1,7 @@
 name: Suggest a Link
 description: Suggest a useful tool, resource, or repository for Awesome Links.
 title: "Link suggestion: "
-labels: []
+labels: ["link-suggestion"]
 body:
   - type: markdown
     attributes:

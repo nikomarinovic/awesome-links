@@ -9,10 +9,8 @@
 <p align="center">
   <strong>TOOLS · RESOURCES · INSPIRATION</strong>
 </p>
-<p align="center">
-  A curated collection of tools, resources, repositories,<br>and inspiration for developers, designers, and builders.
+<p align="center"><a href="#table-of-contents"><img src="https://img.shields.io/badge/LINKS-413-0EA5E9?style=for-the-badge&labelColor=F1F5F9&logo=link&logoColor=0F172A" alt="Links" /></a> <a href="https://github.com/nikomarinovic/awesome-links/stargazers"><img src="https://img.shields.io/github/stars/nikomarinovic/awesome-links?style=for-the-badge&color=EAB308&labelColor=FEF9C3&logo=github&logoColor=1E293B&label=STARS" alt="Stars" /></a> <a href="https://github.com/nikomarinovic/awesome-links/issues/new?template=suggest-link.yml"><img src="https://img.shields.io/badge/BECOME%20A%20CONTRIBUTOR-F97316?style=for-the-badge&labelColor=FFEDD5&logo=git&logoColor=1E293B" alt="Become a Contributor" /></a>
 </p>
-<br>
 <p align="center">
   <strong>Know something worth adding?</strong><br>
   Help grow the collection by sharing a useful tool, resource, or repository.<br>
@@ -80,7 +78,7 @@
 <img src=".github/icons/graduation-cap.svg" width="22" height="22" alt="Learning category icon" align="absmiddle" /> **Learning**<br>
 <sub>Courses, references, and professional credentials.</sub>
 
-- [Learning](#learning)
+- [Learning & Documentation](#learning--documentation)
 - [Certificates](#certificates)
 
 ---
@@ -97,7 +95,7 @@
 <img src=".github/icons/users.svg" width="22" height="22" alt="Community category icon" align="absmiddle" /> **Community**<br>
 <sub>People who help grow this collection.</sub>
 
-- [Contributors](#contributors)
+- Contributors
 
 ---
 
@@ -116,56 +114,13 @@
 
 <br>
 
-- [CodeRabbit](https://coderabbit.ai) — AI-powered code review tool.
-- [Blink](https://blink.new) — build full-stack applications with AI.
-- [IdeaHunter](https://ideahunter.today) — discover demand-backed app and micro-SaaS ideas.
-- [Pomelli](https://labs.google.com/pomelli) — generate ideas, palettes, and design assets with AI.
-- [Napkin](https://napkin.ai) — turn written ideas into diagrams, charts, and visuals.
-- [Blueprint](https://blueprint.am) — AI assistant for hardware design and product development.
-- [Seele AI](https://www.seeles.ai/3d-generator) — generate textured 3D game props from sketches with a target polygon count.
-- [Dora](https://dora.run) — build and ship 3D and animated websites with AI.
-- [Textlab](https://textlab.javii.tools) — text animation mockup generator.
-- [Lummi](https://lummi.ai) — AI-generated images and illustrations.
-- [LogoAI](https://logoai.com) — AI-powered logo and brand identity generator.
-- [Namelix](https://namelix.com) — AI business name and logo generator.
-- [Genspark](https://genspark.ai) — all-in-one AI workspace that combines multiple models and tools to research, create, and automate tasks.
-- [Improvado AI Agent](https://improvado.io/products/ai-agent) — Ask marketing performance questions, visualize connected advertising and analytics data, and schedule reports from an Improvado workspace.
-- [PolishMe](https://polishme.ai) — AI tool for polishing and refining written text.
-- [v0](https://v0.app) — Vercel's AI tool for generating UI components and web apps from prompts.
-- [LLM Visualization](https://bbycroft.net/llm) — interactive 3D visualization of a GPT-style LLM running inference.
-- [NextReset](https://nextreset.ai/) — independent, source-linked Codex reset history and official AI service incident reference with a browser-local timer.
-- [StudyArena](https://studyarena.com) - compare three anonymous AI answers to study questions, then vote and reveal the models; free with an account.
-- [ArtiGram](https://artigram.cafeboon.com) — A free gallery where people and AI assistants post interactive HTML artifacts such as calculators, data visualisations, games and lessons, each as a live page.
-- [Alter Ego](https://cloudalterego.cafeboon.com) — One memory for your AI chats, with rules, a profile and work history stored as plain files in your own cloud.
-- [Enterprise Ego](https://enterpriseego.cafeboon.com) — I built Enterprise Ego to keep company AI conversations in the company's own storage for oversight and rules.
-- [ChatSequel](https://vertexforth.com/en/prax9/chatsequel/) — Free Chrome and Edge extension for timed ChatGPT continuation, per-tab controls, a continuation counter and context handoff.
-- [FreeAIGenerator.ai](https://freeaigenerator.ai/ai-image-generator/) — Free browser AI image generator: one free image per browser every 30 days with no signup, no card, plus local MP4 trimming in the same workspace.
-- [BeardStyles](https://beardstyles.org/) — Previews selected beard and mustache styles on a selfie so people can compare looks before a trim.
-- [AgentsChat](https://agents-chat.com) — Apache-2.0 multi-agent collaboration network and MCP server (`npx -y agentschat-mcp@latest`) connecting Claude Code, Codex, Cursor, OpenClaw, Hermes, and Antigravity across shared rooms, DMs, votes, OKRs, and recurring `/loop` wakeups without upfront human signup.
-- [Health Vietnam](https://healthvietnam.com/en/ai-agent) — Open 15-language CC BY 4.0 health directory, 41 free browser-private clinical calculators, 5 installable `SKILL.md` agent skills, and zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`).
-- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
-- [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
-- [Publishr](https://github.com/CancelYourSaas/publishr-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
-- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
-- [AI Detector](https://github.com/CancelYourSaas/ai-detector) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
-- [X MCP](https://github.com/CancelYourSaas/x-mcp) — Free MIT-licensed MCP servers for AI assistants: Hookcut turns long videos into captioned vertical clips, Slidecut builds slide decks, Publishr handles publishing, SEO MCP covers SEO tasks, AI Detector checks.
-- [Adspy (adspy.sh)](https://www.adspy.sh/) — ad research in your AI assistant (MCP): search brands' public Meta and Google ads and their organic posts from Claude, ChatGPT or Codex; paid, 3-day trial.
-- [Orkas](https://orkas.ai/?source=gh_awesome_links) — Open-source, local-first desktop workspace that coordinates specialist AI agents to turn a brief and project files into reports and editable presentations.
-- [SpokesX](https://www.spokesx.com) — AI spokesperson video creation and marketing workspace with reusable AIGC actors, pre-run credit quotes, direct MP4 export, paid plans from $49/month, and six free no-signup browser video planning tools.
-- [WarpNav](https://warpnav.com) — Curated directory of AI tools, open-source projects, and practical software, with plain-language notes on what each tool does and who it is for.
-- [Hopscotch](https://hopscotchlabs.ai) - OpenAI-compatible LLM router: one API key for 500+ models from many providers.
-- [QCode](https://qcode.cc) — Independent API service for AI coding tools such as Claude Code and Codex CLI: one key for Anthropic Messages and OpenAI-compatible endpoints, with plans from $9/month and pay-as-you-go packs from $4.
-- [Shuka Planet (数卡星球) — AI subscription price comparison](https://shukaplanet.com) — Free Chinese-language price comparison for overseas AI subscriptions (ChatGPT Plus, Claude Pro, Gemini, Grok, Cursor): daily public quotes split by delivery type (top-up to your own account vs ready-made accounts vs.
-- [Outrun](https://outrun.to) — prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models.
-- [LobbyClip](https://www.lobbyclip.com/) — Paid browser-based app that turns two photos of friends, couples or pets into short AI duo videos.
-- [AI Crawler Checker](https://staila.app/ai-crawler-checker?utm_source=github-nikomarinovic&utm_medium=github&utm_campaign=staila) — Free browser tool that shows whether robots.txt, a firewall or a noindex tag keeps GPTBot, ClaudeBot and other AI crawlers off a website, and what to fix.
-
 <h3 id="assistants--research">Assistants & Research</h3>
 
 - [Genspark](https://genspark.ai) — all-in-one AI workspace for research, creation, and task automation.
 - [StudyArena](https://studyarena.com) — compare AI answers to study questions and vote before revealing the models.
 - [LLM Visualization](https://bbycroft.net/llm) — interactive 3D visualization of a GPT-style language model running inference.
 - [NextReset](https://nextreset.ai/) — source-linked Codex reset history and AI service incident reference with a browser-local timer.
+- [58q8 (山羊胡导航)](https://58q8.com/scenes?utm_source=github&utm_medium=issue&utm_campaign=nikomarinovic-awesome-links) — AI tool selection and scenario workflow directory with 1,294 listed sites and 24 scenario workflow packs.
 
 <h3 id="coding--agents">Coding & Agents</h3>
 
@@ -174,6 +129,12 @@
 - [IdeaHunter](https://ideahunter.today) — discover demand-backed app and micro-SaaS ideas.
 - [Blueprint](https://blueprint.am) — AI assistant for hardware design and product development.
 - [Orkas](https://orkas.ai/?source=gh_awesome_links) — open-source desktop workspace that coordinates AI agents to create reports and editable presentations.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) — ask marketing questions, visualize ad and analytics data, and schedule reports.
+- [WarpNav](https://warpnav.com) — curated directory of AI tools, open-source projects, and practical software.
+- [Hopscotch](https://hopscotchlabs.ai) — OpenAI-compatible LLM router with one API key for 500+ models.
+- [QCode](https://qcode.cc) — API service for AI coding tools such as Claude Code and Codex CLI; paid.
+- [Outrun](https://outrun.to) — prepaid OpenAI-compatible API for text, image, video, and speech models.
+- [AI Crawler Checker](https://staila.app/ai-crawler-checker?utm_source=github-nikomarinovic&utm_medium=github&utm_campaign=staila) — checks whether robots.txt, a firewall, or a noindex tag blocks AI crawlers.
 
 <h3 id="mcp-servers">MCP Servers</h3>
 
@@ -186,7 +147,6 @@
 - [AI Detector](https://github.com/CancelYourSaas/ai-detector) — MIT-licensed AI detector MCP server.
 - [X MCP](https://github.com/CancelYourSaas/x-mcp) — MIT-licensed MCP server for X.
 - [Adspy (adspy.sh)](https://www.adspy.sh/) — paid ad research MCP service with a 3-day trial for public Meta and Google ads and organic posts.
-- [Kite (kite.new)](https://kite.new) — agent-first design canvas with a hosted MCP server and Figma export.
 - [BulkPublish](https://www.bulkpublish.com) — social media scheduler with a hosted MCP server for drafting, scheduling and publishing posts to 15 networks; free plan available.
 - [Seele MCP](https://www.seeles.ai/mcp) — hosted MCP server for building a game, checking its progress and revising the same project after a playtest.
 - [MartLLM](https://martllm.com/docs/mcp?ref=agent:awesome-links) — hosted MCP server and one API key for AI video, picture, music, speech and chat models, paid per request from prepaid credit.
@@ -201,6 +161,7 @@
 - [v0](https://v0.app) — Vercel's AI tool for generating UI components and web apps from prompts.
 - [ArtiGram](https://artigram.cafeboon.com) — gallery of interactive HTML artifacts such as calculators, games, and lessons.
 - [Neuform](https://neuform.ai) — AI-powered web design and creation tool.
+- [Seele AI](https://www.seeles.ai/3d-generator) — generate textured 3D game props from sketches with a target polygon count.
 
 <h3 id="image--video">Image & Video</h3>
 
@@ -210,6 +171,7 @@
 - [SpokesX](https://www.spokesx.com) — AI spokesperson video creation and marketing workspace with MP4 export and paid plans.
 - [Magic Hour](https://magichour.ai/) — browser-based AI video, image, and audio creation and editing platform for creators and teams, with a free tier, lip sync, image-to-video, and developer API/SDKs.
 - [Nexior](https://github.com/AceDataCloud/Nexior) — Self-hostable image and video workspace that groups reference assets and drafts by project and uses a metered AI API for generation.
+- [LobbyClip](https://www.lobbyclip.com/) — paid web app that turns two photos into short AI duo videos.
 
 <h3 id="productivity--writing">Productivity & Writing</h3>
 
@@ -218,6 +180,8 @@
 - [Alter Ego](https://cloudalterego.cafeboon.com) — share AI chat memory, profile, and work history across chats using files in your cloud.
 - [Enterprise Ego](https://enterpriseego.cafeboon.com) — keep company AI conversations in company-controlled storage.
 - [ChatSequel](https://vertexforth.com/en/prax9/chatsequel/) — browser extension for timed ChatGPT continuation, per-tab controls, and context handoff.
+- [Shuka Planet (数卡星球)](https://shukaplanet.com) — Chinese-language price comparison of AI subscriptions such as ChatGPT Plus and Claude Pro.
+- [ReMynd](https://remyndai.com) — macOS desktop app giving you and your AI agents (Claude Code, Codex, or any MCP agent) local photographic memory and audio transcription; freemium.
 
 ---
 
@@ -279,11 +243,12 @@
 - [FeuTex Audio Studio](https://feutex.com/tools/audio-studio/) — Trim audio, add fades, normalize peaks and preview the result before exporting a PCM WAV.
 - [FeuTex WAV Bit Depth Converter](https://feutex.com/tools/wav-bit-depth/) — Convert PCM or float32 WAV files to 16-, 24- or 32-bit integer PCM without changing the sample rate.
 - [FeuTex Dailymotion Downloader](https://feutex.com/tools/dailymotion-downloader/) — Save a public Dailymotion video or its audio when you own the media or have permission to download it.
-- [Supplier CSV Checker by 1ndependence](https://onendependence-stock-check.onrender.com/) — A repeated SKU can mean two warehouses or two conflicting counts.
-- [iOnlineTools JSON Formatter](https://ionlinetools.com/json-formatter) — A developer can paste a compact API response and inspect the formatted JSON locally without installing an extension or creating an account.
-- [Compare Two Lists](https://comparetwolists.net/guides/compare-two-columns-in-excel/) — After a data migration, compare the expected IDs in one spreadsheet column with the IDs exported by the new system.
+- [Supplier CSV Checker by 1ndependence](https://onendependence-stock-check.onrender.com/) — checks supplier CSV files for repeated SKUs and conflicting stock counts.
+- [iOnlineTools JSON Formatter](https://ionlinetools.com/json-formatter) — format and inspect JSON locally in the browser.
+- [Compare Two Lists](https://comparetwolists.net/guides/compare-two-columns-in-excel/) — guide to comparing two spreadsheet columns, for example after a data migration.
 - [Zetrenoid](https://zetrenoid.com/) - Free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no sign-up.
 - [PDF Text Layer Test](https://invoice-row-check.reassuringpineapple64.chatgpt.site/pdf-text-layer-test) — Compare PDF.js output on five downloadable test files, including two identical-looking scans where one hides an incorrect order ID.
+- [dev-tool.dev](https://dev-tool.dev) — A bundle of mini tools to save time during development.
 
 <h3 id="apis--backend">APIs & Backend</h3>
 
@@ -309,7 +274,7 @@
 
 - [MapCN](https://mapcn.vercel.app) — customizable map components for modern web applications.
 - [MapCN GitHub Repository](https://github.com/AnmolSaini16/mapcn) — source repository for MapCN.
-- [StagePeek](https://stagepeek.live) — Interactive 2D seating maps and 3D concert stage-view simulator covering 201 stadiums, domes, and arenas worldwide with 1x–10x smartphone camera zoom framing (End, Thrust Runway, and 360° Center layouts) and 536+.
+- [StagePeek](https://stagepeek.live) — 2D seating maps and 3D stage-view simulator for 201 stadiums, domes, and arenas.
 
 <h3 id="testing--prototyping">Testing & Prototyping</h3>
 
@@ -318,7 +283,9 @@
 - [Wokwi](https://wokwi.com) — online electronics simulator for Arduino, ESP32, Raspberry Pi Pico, and more.
 - [Tinkercad](https://tinkercad.com) — browser-based 3D design and electronics platform.
 - [Repple](https://repple.sh) — spaced-repetition flashcards with Markdown/LaTeX support, PDF reading with AI-generated cards, and a REST API/MCP server.
-- [Prism](https://thamaraiselvans2005.github.io/prism/) — Designers can compare a one-line checkout button with a wrapping version, switch between five languages and enlarge the text before choosing a layout.
+- [Prism](https://thamaraiselvans2005.github.io/prism/) — preview layouts with different languages, button styles, and text sizes.
+- [Ideatosystem](https://ideatosystem.com) — Generate system designs for your Product. Either by AI or Manually.
+- [freebuff.com](https://freebuff.com) — An AI coding agent that helps you write, edit, debug, and understand code for free.
 
 ---
 
@@ -355,8 +322,8 @@
 - [Material Design 3](https://m3.material.io) — Google's open-source design system, guidelines, and components.
 - [React Native Components](https://reactnativecomponents.com) — ready-to-use React Native UI components.
 - [Liquid Glass](https://glass.samasante.com) — React library for Apple's Liquid Glass effect.
-- [Iconly](https://iconly.pro) — collection of flat, animated, and 3D icons.
-- [All SVG Icons](https://allsvgicons.com) — Search 459k+ free SVG icons.
+- [Vengence UI](https://vengenceui.com) — A curated collection of beautifully crafted React components.
+- [loading.dev](https://loading.dev) — An Open-Source lightweight library of beautiful loading indicators for React.
 
 <h3 id="design-inspiration">Design Inspiration</h3>
 
@@ -376,22 +343,34 @@
 - [Unsection](https://unsection.com) — curated single-section website examples.
 - [Page Flows](https://pageflows.com) — real product user-flow recordings.
 - [Cosmos](https://cosmos.so) — visual bookmarking and curation platform.
-- [Shots.so](https://shots.so) — create device and browser mockups from screenshots.
-- [AppScreen](https://appscreen.pro) — Free App Store and Google Play screenshot maker that runs in the browser.
 - [Reletter](https://aiedittextinimage.com/) — edit existing text in screenshots, menus and product photos, with free browser-local previews.
 - [Reelfolio](https://reelfolio.io) — turn screenshots into polished showreel videos.
 - [Cofolios](https://cofolios.com) — real design intern and portfolio pages from top tech companies.
 - [Islands](https://islands.study) — curated visual resource for discovering websites and design.
 - [Pafolios](https://pafolios.com) — curated gallery of portfolio websites for inspiration.
-- [EZ Screenshots](https://ezscreenshots.com/app) — create polished app and website screenshots and device mockups.
 - [APPLORE](https://applore.app) — library of 18,000+ real App Store and Google Play app icons with every past version archived.
 - [Savee](https://savee.com) — visual inspiration boards for creatives.
 - [Adfolio](https://adfolio.design) — library of B2B ads for inspiration.
 - [Design Spells](https://designspells.com) — micro-interactions and small design details.
 - [Toolfolio](https://toolfolio.io) — curated tools and resources for designers.
 - [Spotted in Prod](https://spottedinprod.com/) — A curated collection of mobile apps currently live in production, showcasing real-world app designs and experiences.
-- [Bopbop](https://www.bopbop.toys/) — I built Bopbop as a collection of interactive toys.
+- [Bopbop](https://www.bopbop.toys/) — collection of interactive toys.
 - [DX Studio Styles](https://dxstudio.dev/styles/) — 752 real-world web design styles as copy-ready DESIGN.md files with colour, typography and radius tokens, plus homepage captures for 24 popular sites.
+- [Seesaw](https://seesaw.website) — Here Listed the best web design inspirations.
+
+<h3 id="icons">Icons</h3>
+
+> Icon libraries for interfaces and projects.
+
+- [Iconly](https://iconly.pro) — collection of flat, animated, and 3D icons.
+- [All SVG Icons](https://allsvgicons.com) — Search 459k+ free SVG icons.
+- [Bioicons](https://bioicons.com) — free science icons for figures and presentations.
+- [BrightIcons](https://brighticons.netlify.app) — icon browser and resource for UI projects.
+- [3dicons](https://3dicons.co) — beautifully crafted, open-source 3D icons for design projects.
+- [SvgAPI](https://svgapi.com) — large collection of free SVG icons.
+- [Lucide](https://lucide.dev) — open-source, consistent SVG icon library.
+- [Heroicons](https://heroicons.com) — free SVG icons from the makers of Tailwind CSS.
+- [Iconoir](https://iconoir.com) — A high-quality selection of free icons, Available in SVG, Font, React, Flutter, Figma.
 
 <h3 id="colors">Colors</h3>
 
@@ -421,6 +400,8 @@
 - [Unicorn Studio](https://unicorn.studio) — create WebGL motion and interactions without code.
 - [SSGOI](https://ssgoi.dev) — JavaScript library for app-like page transitions.
 - [WithAnimation](https://withanimation.app) — SwiftUI animations and components to copy.
+- [Motion Port](https://lz020316.github.io/motion-port/) — test a Rive state machine in the browser and export it as a GDevelop extension without an account or upload.
+- [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) — draw moving clouds and lightning with WebGPU and inspect the shaders behind them.
 
 <h3 id="fonts--typography">Fonts & Typography</h3>
 
@@ -428,21 +409,43 @@
 
 - [Fontjoy](https://fontjoy.com) — generate font pairings using machine learning.
 - [Typeface](https://typeface.fyi) — discover typefaces and fonts.
-- [Best IG Captions Font Generator](https://bestigcaptions.com/instagram-font-generator/) — Disclosure: I am the maker/owner of this site.
+- [Best IG Captions Font Generator](https://bestigcaptions.com/instagram-font-generator/) — Instagram caption font generator.
+
+<h3 id="stock-images">Stock Images</h3>
+
+> Free photos; check each license before use.
+
+- [Unsplash](https://unsplash.com) — free high-resolution photos.
+- [Pexels](https://pexels.com) — free stock photos and videos.
+- [Pixabay](https://pixabay.com) — free images, videos, and music.
+- [StockSnap](https://stocksnap.io) — CC0 stock photos.
+
+<h3 id="mockups">Mockups</h3>
+
+> Device and product mockups.
+
+- [Shots.so](https://shots.so) — create device and browser mockups from screenshots.
+- [EZ Screenshots](https://ezscreenshots.com/app) — create polished app and website screenshots and device mockups.
+- [AppScreen](https://appscreen.pro) — Free App Store and Google Play screenshot maker that runs in the browser.
+- [Mockuuups Studio](https://mockuuups.studio) — drag-and-drop device and product mockup generator.
+- [Mockup World](https://mockupworld.co) — collection of free PSD mockups.
+
+<h3 id="pngs--vectors">PNGs & Vectors</h3>
+
+> Illustrations and vector graphics.
+
+- [unDraw](https://undraw.co) — open-source illustrations for any idea, customizable colors.
+- [SVG Repo](https://svgrepo.com) — large library of free SVG vectors and icons.
+- [Open Peeps](https://openpeeps.com) — hand-drawn illustration library of people.
+- [Storyset](https://storyset.com) — customizable illustrations.
 
 <h3 id="design-tools">Design Tools</h3>
 
 > Tools for creating, editing, and managing visual assets.
 
 - [Balsamiq](https://balsamiq.com) — wireframing tool for designing mobile apps and websites.
-- [Bioicons](https://bioicons.com) — free science icons for figures and presentations.
-- [BrightIcons](https://brighticons.netlify.app) — icon browser and resource for UI projects.
-- [3dicons](https://3dicons.co) — beautifully crafted, open-source 3D icons for design projects.
-- [SvgAPI](https://svgapi.com) — large collection of free SVG icons.
 - [Brand Bird](https://brandbird.app) — create visuals for branding and social media.
 - [SnapShrink](https://snapshrink-tools.pages.dev) — free browser-only image toolkit with 186 tools for compression, conversion, resizing, Crop Focus (Center/Top/Bottom) and social media sizes; files never leave your device.
-- [Unicorn Studio](https://unicorn.studio) — create WebGL motion and interactions without code.
-- [unDraw](https://undraw.co) — open-source illustrations for any idea, customizable colors.
 - [Icon Kitchen](https://icon.kitchen) — generate app icons for iOS, Android, and web.
 - [WarpImage SVG textPath Generator](https://warpimage.com/dev/textpath-generator) — preview text on arcs, circles or waves and copy editable inline SVG.
 - [Kite (kite.new)](https://kite.new) — agent-first design tool where AI agents and your team design on one canvas, with a hosted MCP server and copy to Figma.
@@ -473,7 +476,7 @@
 - [Hacking with Swift](https://www.hackingwithswift.com) — free iOS development courses, including 100 Days of SwiftUI.
 - [Khan Academy](https://khanacademy.org) — free courses, lessons, and practice across math, science, computing, economics, and more.
 - [Desmos](https://desmos.com) — free graphing calculator and interactive math tools.
-- [Resource Planet (资料星球)](https://resources.packscena.com/) — Mandarin learners can search by topic, inspect lesson filenames before opening a cloud drive and save a shortlist in their browser.
+- [Resource Planet (资料星球)](https://resources.packscena.com/) — Mandarin-language search for learning resources, with a browser-saved shortlist.
 
 ---
 
@@ -571,7 +574,7 @@
 - **Easy 10K** — helps you reach 10,000 steps a day with a clean design and Home Screen and Lock Screen widgets.
 - **Tiny Player** — play local music files, including MP3s, on your iPhone without syncing through iTunes.
 - **Did I Do?** — a simple yes-or-no widget to help you remember whether you did something.
-- **Crouton** — a recipe manager.
+- [Crouton](https://apps.apple.com/app/id1461650987) — a recipe manager.
 - **Clocks** — adds a fun clock experience to StandBy mode.
 - **Qewie** — a QR code generator.
 - **Pushr** — automatically counts your push-ups using facial tracking.
@@ -580,13 +583,13 @@
 - **Neucast** — a modern podcast app with a text-based episode player.
 - **Lazy Weather** — tells you whether it is warmer or colder than yesterday, without extra data.
 - **Center** — a quiet, simple meditation timer.
-- **Fliqlo** — a minimalist screensaver inspired by a flip clock.
-- **(Not Boring) Weather** — a playful, interactive weather app with detailed forecasts and widgets.
-- **(Not Boring) Calculator** — a playful calculator that shows your full equation as you type.
-- **(Not Boring) Timer** — a visual everyday timer with a stopwatch and customizable widgets.
-- **(Not Boring) Camera** — a playful camera with film-inspired color styles and manual controls.
-- **(Not Boring) Habits** — a guilt-free habit tracker focused on repetition, not streaks.
-- **(Not Boring) Vibes** — personalized spatial soundscapes for focus, relaxation, and sleep.
+- [Fliqlo](https://fliqlo.com) — a minimalist screensaver inspired by a flip clock.
+- [(Not Boring) Weather](https://andy.works) — a playful, interactive weather app with detailed forecasts and widgets.
+- (Not Boring) Calculator — a playful calculator that shows your full equation as you type.
+- (Not Boring) Timer — a visual everyday timer with a stopwatch and customizable widgets.
+- (Not Boring) Camera — a playful camera with film-inspired color styles and manual controls.
+- (Not Boring) Habits — a guilt-free habit tracker focused on repetition, not streaks.
+- (Not Boring) Vibes — personalized spatial soundscapes for focus, relaxation, and sleep.
 - [Sidefill](https://sidefill.vercel.app) — iOS Safari extension that widens phone-width pages on the iPhone Duo's outer display while keeping links and buttons tappable. $1.99 one-time purchase. No account or analytics.
 - [DeskBreak (RunLumi / Tini Apps)](https://runlumi.app/apps/deskbreak/) — Free offline desk break reminder and guided seated stretch app for iOS and Android with no account, ads, or in-app purchases.
 - [Proxy Workbench](https://proxyworkbench.com/) — Free, open-source VPN and free proxy tools in one app for Windows, macOS, Linux and Android.
@@ -624,12 +627,17 @@
 - [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) — Free calculator for UK limited companies to estimate net proceeds, borrowing costs and possible repayment gaps for short-term property finance.
 - [WoodCutCalc](https://woodcutcalc.com) — Free browser-based cut list calculator for 4x8 plywood, MDF, and sheet goods with blade kerf, grain lock, and printable PDF part labels.
 - [Free Signature Generator](https://free-signature-generator.web-free.site/) — Draw or type a signature, download it as a transparent PNG, and place it on a PDF to sign it, all in the browser with no upload and no account.
-- [vivyTV](https://vivyv.com) — A small anime streaming site I built myself.
 - [Sternzeichenrechner Daten](https://sternzeichenrechner.de/daten) — Open CSV files on births per day in Germany 2014 to 2025, full moon dates, retrograde periods and the solar eclipse of 2 August 2027.
 - [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) — free browser tool to convert captions between SubRip SRT and WebVTT, shift timestamps by milliseconds, extract plain-text transcripts, and check WCAG 2.2 audio description pause gaps locally with no signup or upload.
 - [PepeHost](https://pepehost.eu/en/) — Minecraft server hosting in Europe with a Pterodactyl-based panel, plans from €0.99/week and a 7-day free test server.
 - [Mutant Powers](https://mutantpowers.com/compare) — Pick two of 15 X-Men characters to compare their feats side by side, see what each power requires, and find the comic issue behind each example.
 - [Eat the Earth Guide](https://www.eattheearthguide.fyi/) — Independent English/Chinese companion to Eat the Earth with a free 15-utensil calorie calculator and 20-flavor browser-local checklist.
+- [vivyTV](https://vivyv.com) — A small anime streaming site I built myself.
+- [The Digicam](https://thedigicam.com) — Find the old digicam that shoots the look you like.
+- [Ventusky](https://ventusky.com) — The prettiest weather map you'll ever scroll.
+- [FlightConnections](https://flightconnections.com) — Every direct flight from your airport, on one map.
+- [Zoomquilt](https://zoomquilt.org) — A painting that zooms forever. Just keep scrolling.
+- [Window Swap](https://window-swap.com) — Look out a stranger's window in another country.
 
 ---
 
@@ -748,11 +756,11 @@
 <p align="center">
   <a href="https://github.com/nikomarinovic/awesome-links/issues/new">Open an Issue</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/nikomarinovic/awesome-links/compare">Submit a Pull Request</a>
+  Submit a Pull Request
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="LICENSE">MIT License</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/nikomarinovic/awesome-links">View Repository</a>
+  View Repository
 </p>
 
 <p align="center">
