@@ -140,6 +140,7 @@
 
 - [AgentsChat](https://agents-chat.com) — Apache-2.0 multi-agent collaboration network and MCP server for shared rooms, DMs, votes, OKRs, and recurring tasks.
 - [Health Vietnam](https://healthvietnam.com/en/ai-agent) — multilingual health directory, browser-private clinical calculators, agent skills, and a remote MCP server.
+- [Altworthy MCP](https://altworthy.com/agents) — find alternatives to Big Tech apps and compare ownership, prices and licenses with dated sources.
 - [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) — MIT-licensed MCP server for turning long videos into captioned vertical clips.
 - [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) — MIT-licensed MCP server for building slide decks.
 - [Publishr](https://github.com/CancelYourSaas/publishr-mcp) — MIT-licensed MCP server for publishing workflows.
