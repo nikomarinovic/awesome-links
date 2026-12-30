@@ -640,6 +640,7 @@
 - [FlightConnections](https://flightconnections.com) — Every direct flight from your airport, on one map.
 - [Zoomquilt](https://zoomquilt.org) — A painting that zooms forever. Just keep scrolling.
 - [Window Swap](https://window-swap.com) — Look out a stranger's window in another country.
+- [Amazon VAT & FBA Reconciler](https://amazon-vat.metamirror.club/) — Browser-local Amazon EU/UK VAT & FBA settlement auditor with statutory FX calibration (ECB/HMRC), cross-year Art. 90 credit-note period checks, and zero-dependency CLI verification kits.
 
 ---
 
