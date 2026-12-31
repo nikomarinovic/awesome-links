@@ -598,6 +598,7 @@
 - [Folia for Mac](https://www.foliapad.com/) — Edit Markdown notes alongside a PDF or float a note above a video call. One-time purchase after a three-day trial.
 - [Sofia Instagram Character Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) — Check caption length including hashtags before posting to Instagram.
 - [frameyeet](https://frameyeet.com) — Free video editor in the browser that goes through a long gameplay recording or travel vlog, suggests moments for vertical 9:16 shorts, and lets you edit and export them.
+- [Tempo Macro](https://tempo-macro-guide.buddystudy-ghkdqhrbals.workers.dev/) — A Windows macro recorder that lets you shorten one mouse drag without changing its path.
 
 ---
 
