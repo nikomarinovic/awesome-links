@@ -641,6 +641,7 @@
 - [Zoomquilt](https://zoomquilt.org) — A painting that zooms forever. Just keep scrolling.
 - [Window Swap](https://window-swap.com) — Look out a stranger's window in another country.
 - [Amazon VAT & FBA Reconciler](https://amazon-vat.metamirror.club/) — Browser-local Amazon EU/UK VAT & FBA settlement auditor with statutory FX calibration (ECB/HMRC), cross-year Art. 90 credit-note period checks, and zero-dependency CLI verification kits.
+- [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?src=github&t=shipping) — Compare how broad, phrase and exact Google Ads negatives would filter a list of searches in your browser.
 
 ---
 
