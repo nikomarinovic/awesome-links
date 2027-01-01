@@ -403,6 +403,7 @@
 - [WithAnimation](https://withanimation.app) — SwiftUI animations and components to copy.
 - [Motion Port](https://lz020316.github.io/motion-port/) — test a Rive state machine in the browser and export it as a GDevelop extension without an account or upload.
 - [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) — draw moving clouds and lightning with WebGPU and inspect the shaders behind them.
+- [ExactGIF](https://exactgif.com/) — Turn a video into a GIF under a size limit in your browser, with the option to keep the frame rate fixed for a motion preview.
 
 <h3 id="fonts--typography">Fonts & Typography</h3>
 
