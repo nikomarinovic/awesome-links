@@ -600,6 +600,7 @@
 - [Sofia Instagram Character Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) — Check caption length including hashtags before posting to Instagram.
 - [frameyeet](https://frameyeet.com) — Free video editor in the browser that goes through a long gameplay recording or travel vlog, suggests moments for vertical 9:16 shorts, and lets you edit and export them.
 - [Tempo Macro](https://tempo-macro-guide.buddystudy-ghkdqhrbals.workers.dev/) — A Windows macro recorder that lets you shorten one mouse drag without changing its path.
+- [PurposeGate](https://purposegate.com) — IPhone app that puts a short pause and the question "what did you mean to do?" in front of the apps you choose, during the hours you set.
 
 ---
 
