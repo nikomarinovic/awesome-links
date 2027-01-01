@@ -693,6 +693,8 @@
   <a href="https://github.com/Maclean-D"><img src=".github/avatars/Maclean-D.svg" width="64" height="64" alt="Maclean-D" title="Maclean-D" /></a>
   <a href="https://github.com/scrummitch"><img src=".github/avatars/scrummitch.svg" width="64" height="64" alt="scrummitch" title="scrummitch" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
+  <a href="https://github.com/codingwithagentsio"><img src=".github/avatars/codingwithagentsio.svg" width="64" height="64" alt="codingwithagentsio" title="codingwithagentsio" /></a>
+  <a href="https://github.com/tcmartin"><img src=".github/avatars/tcmartin.svg" width="64" height="64" alt="tcmartin" title="tcmartin" /></a>
   <a href="https://github.com/nehemiahjuan"><img src=".github/avatars/nehemiahjuan.svg" width="64" height="64" alt="nehemiahjuan" title="nehemiahjuan" /></a>
   <a href="https://github.com/hculap"><img src=".github/avatars/hculap.svg" width="64" height="64" alt="hculap" title="hculap" /></a>
   <a href="https://github.com/ghkdqhrbals"><img src=".github/avatars/ghkdqhrbals.svg" width="64" height="64" alt="ghkdqhrbals" title="ghkdqhrbals" /></a>
