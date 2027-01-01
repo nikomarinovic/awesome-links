@@ -647,6 +647,7 @@
 - [Amazon VAT & FBA Reconciler](https://amazon-vat.metamirror.club/) — Browser-local Amazon EU/UK VAT & FBA settlement auditor with statutory FX calibration (ECB/HMRC), cross-year Art. 90 credit-note period checks, and zero-dependency CLI verification kits.
 - [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?src=github&t=shipping) — Compare how broad, phrase and exact Google Ads negatives would filter a list of searches in your browser.
 - [AI Agent Cost and ROI Calculator](https://szymonpaluch.com/ai-agent-cost-calculator) — Compare two workflows, include staff time spent correcting errors and see how much you can pay for an AI agent to break even on time.
+- [AI Agency Cost Calculator](https://aiagencysearch.com/ai-agency-cost-calculator) — Estimate an AI project budget from your hours and the hourly rates agencies publish, free and with no account.
 
 ---
 
