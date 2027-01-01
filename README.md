@@ -451,6 +451,7 @@
 - [WarpImage SVG textPath Generator](https://warpimage.com/dev/textpath-generator) — preview text on arcs, circles or waves and copy editable inline SVG.
 - [Kite (kite.new)](https://kite.new) — agent-first design tool where AI agents and your team design on one canvas, with a hosted MCP server and copy to Figma.
 - [PixelArtHive](https://pixelarthive.com/) — PixelArtHive converts images to pixel art and upscales pixel-art sprites in the browser.
+- [DESIGN:OS Studio](https://github.com/jangtrinh/design-os-studio) — free native interface design app that opens and saves .fig files and connects to coding agents through MCP.
 
 ---
 
