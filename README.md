@@ -250,6 +250,7 @@
 - [Zetrenoid](https://zetrenoid.com/) - Free tools to clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no sign-up.
 - [PDF Text Layer Test](https://invoice-row-check.reassuringpineapple64.chatgpt.site/pdf-text-layer-test) — Compare PDF.js output on five downloadable test files, including two identical-looking scans where one hides an incorrect order ID.
 - [dev-tool.dev](https://dev-tool.dev) — A bundle of mini tools to save time during development.
+- [TDD-for-Agents Prompt Generator](https://codingwithagents.io/tools/agents/tdd-prompt/) — Free browser tool for converting a change request, acceptance criteria, and test command into a test-first coding-agent prompt.
 
 <h3 id="apis--backend">APIs & Backend</h3>
 
