@@ -172,6 +172,7 @@
 - [BeardStyles](https://beardstyles.org/) — preview selected beard and mustache styles on a selfie.
 - [SpokesX](https://www.spokesx.com) — AI spokesperson video creation and marketing workspace with MP4 export and paid plans.
 - [Magic Hour](https://magichour.ai/) — browser-based AI video, image, and audio creation and editing platform for creators and teams, with a free tier, lip sync, image-to-video, and developer API/SDKs.
+- [GenPlenty](https://genplenty.com/) — generate a still image and animate it with a camera or subject motion prompt.
 - [Nexior](https://github.com/AceDataCloud/Nexior) — Self-hostable image and video workspace that groups reference assets and drafts by project and uses a metered AI API for generation.
 - [LobbyClip](https://www.lobbyclip.com/) — paid web app that turns two photos into short AI duo videos.
 
