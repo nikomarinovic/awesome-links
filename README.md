@@ -603,6 +603,7 @@
 - [frameyeet](https://frameyeet.com) — Free video editor in the browser that goes through a long gameplay recording or travel vlog, suggests moments for vertical 9:16 shorts, and lets you edit and export them.
 - [Tempo Macro](https://tempo-macro-guide.buddystudy-ghkdqhrbals.workers.dev/) — A Windows macro recorder that lets you shorten one mouse drag without changing its path.
 - [PurposeGate](https://purposegate.com) — IPhone app that puts a short pause and the question "what did you mean to do?" in front of the apps you choose, during the hours you set.
+- [Sidefill Clear](https://apps.apple.com/app/id6848483855) — iOS Safari extension that blocks ad scripts, ad images, and trackers with bundled EasyList and EasyPrivacy rules, and widens phone-width pages across the iPhone Duo's outer display. Free download with a 7-day free trial, then monthly or yearly subscription; no account or analytics.
 
 ---
 
