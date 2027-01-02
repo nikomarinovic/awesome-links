@@ -605,6 +605,16 @@
 - [frameyeet](https://frameyeet.com) — Free video editor in the browser that goes through a long gameplay recording or travel vlog, suggests moments for vertical 9:16 shorts, and lets you edit and export them.
 - [Tempo Macro](https://tempo-macro-guide.buddystudy-ghkdqhrbals.workers.dev/) — A Windows macro recorder that lets you shorten one mouse drag without changing its path.
 - [PurposeGate](https://purposegate.com) — IPhone app that puts a short pause and the question "what did you mean to do?" in front of the apps you choose, during the hours you set.
+- [Agitate](https://agitate.lawoflarge.app) — Times film development and signals agitation and draining with haptics.
+- [MixGrade](https://mixgrade.lawoflarge.app) — Replays transitions in a recorded DJ set and compares tempos.
+- [Manymo](https://manymo.lawoflarge.app) — Runs timed geography quizzes and lets a friend take the same challenge online.
+- [Sunlit](https://sunlit.lawoflarge.app) — Shows where the sun will set in the iPhone camera view.
+- [Nixring](https://nixring.lawoflarge.app) — Previews call blocking rules without reading the address book.
+- [Talqa](https://talqa.lawoflarge.app) — Estimates conversational turns during story time on the device.
+- [Münzo](https://muenzo.lawoflarge.app/euro-cash-counter) — Totals euro notes, coins and rolls by denomination.
+- [Voltsy](https://voltsy.lawoflarge.app) — Shows iPhone battery history and charge reminders.
+- [Wallby](https://wallby.lawoflarge.app) — Pairs countdown widgets with matching wallpapers and icons.
+- [Zinsklar](https://zinsklar.lawoflarge.app/en/) — Models savings after inflation and German taxes in a German-language interface.
 
 ---
 
