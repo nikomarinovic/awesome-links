@@ -735,6 +735,7 @@
   <a href="https://github.com/Hinstein"><img src=".github/avatars/Hinstein.svg" width="64" height="64" alt="Hinstein" title="Hinstein" /></a>
   <a href="https://github.com/lamama9"><img src=".github/avatars/lamama9.svg" width="64" height="64" alt="lamama9" title="lamama9" /></a>
   <a href="https://github.com/SebastiaanBoon"><img src=".github/avatars/SebastiaanBoon.svg" width="64" height="64" alt="SebastiaanBoon" title="SebastiaanBoon" /></a>
+  <a href="https://github.com/ShakeLv"><img src=".github/avatars/ShakeLv.svg" width="64" height="64" alt="ShakeLv" title="ShakeLv" /></a>
   <a href="https://github.com/seanaherndrexel"><img src=".github/avatars/seanaherndrexel.svg" width="64" height="64" alt="seanaherndrexel" title="seanaherndrexel" /></a>
   <a href="https://github.com/not1103"><img src=".github/avatars/not1103.svg" width="64" height="64" alt="not1103" title="not1103" /></a>
   <a href="https://github.com/robertkeus"><img src=".github/avatars/robertkeus.svg" width="64" height="64" alt="robertkeus" title="robertkeus" /></a>
