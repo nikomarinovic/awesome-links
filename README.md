@@ -678,6 +678,7 @@
   <a href="https://github.com/nikomarinovic"><img src=".github/avatars/nikomarinovic.svg" width="64" height="64" alt="nikomarinovic" title="nikomarinovic" /></a>
   <a href="https://github.com/LanternW"><img src=".github/avatars/LanternW.svg" width="64" height="64" alt="LanternW" title="LanternW" /></a>
   <a href="https://github.com/AleksChen"><img src=".github/avatars/AleksChen.svg" width="64" height="64" alt="AleksChen" title="AleksChen" /></a>
+  <a href="https://github.com/johnisanerd"><img src=".github/avatars/johnisanerd.svg" width="64" height="64" alt="johnisanerd" title="johnisanerd" /></a>
   <a href="https://github.com/hehehai"><img src=".github/avatars/hehehai.svg" width="64" height="64" alt="hehehai" title="hehehai" /></a>
   <a href="https://github.com/al-global-tech"><img src=".github/avatars/al-global-tech.svg" width="64" height="64" alt="al-global-tech" title="al-global-tech" /></a>
   <a href="https://github.com/acedatacloud-dev"><img src=".github/avatars/acedatacloud-dev.svg" width="64" height="64" alt="acedatacloud-dev" title="acedatacloud-dev" /></a>
@@ -689,12 +690,11 @@
   <a href="https://github.com/LahiruDilhara"><img src=".github/avatars/LahiruDilhara.svg" width="64" height="64" alt="LahiruDilhara" title="LahiruDilhara" /></a>
   <a href="https://github.com/gentil-m"><img src=".github/avatars/gentil-m.svg" width="64" height="64" alt="gentil-m" title="gentil-m" /></a>
   <a href="https://github.com/ZeroLogAdminCH"><img src=".github/avatars/ZeroLogAdminCH.svg" width="64" height="64" alt="ZeroLogAdminCH" title="ZeroLogAdminCH" /></a>
+  <a href="https://github.com/jasonjin-ai"><img src=".github/avatars/jasonjin-ai.svg" width="64" height="64" alt="jasonjin-ai" title="jasonjin-ai" /></a>
   <a href="https://github.com/JerryLiang"><img src=".github/avatars/JerryLiang.svg" width="64" height="64" alt="JerryLiang" title="JerryLiang" /></a>
-  <a href="https://github.com/johnisanerd"><img src=".github/avatars/johnisanerd.svg" width="64" height="64" alt="johnisanerd" title="johnisanerd" /></a>
   <a href="https://github.com/Keplerrrrrrrr"><img src=".github/avatars/Keplerrrrrrrr.svg" width="64" height="64" alt="Keplerrrrrrrr" title="Keplerrrrrrrr" /></a>
   <a href="https://github.com/itsloukman"><img src=".github/avatars/itsloukman.svg" width="64" height="64" alt="itsloukman" title="itsloukman" /></a>
   <a href="https://github.com/Maclean-D"><img src=".github/avatars/Maclean-D.svg" width="64" height="64" alt="Maclean-D" title="Maclean-D" /></a>
-  <a href="https://github.com/scrummitch"><img src=".github/avatars/scrummitch.svg" width="64" height="64" alt="scrummitch" title="scrummitch" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
   <a href="https://github.com/codingwithagentsio"><img src=".github/avatars/codingwithagentsio.svg" width="64" height="64" alt="codingwithagentsio" title="codingwithagentsio" /></a>
   <a href="https://github.com/tcmartin"><img src=".github/avatars/tcmartin.svg" width="64" height="64" alt="tcmartin" title="tcmartin" /></a>
@@ -741,6 +741,7 @@
   <a href="https://github.com/shmuelhizmi"><img src=".github/avatars/shmuelhizmi.svg" width="64" height="64" alt="shmuelhizmi" title="shmuelhizmi" /></a>
   <a href="https://github.com/streamentry"><img src=".github/avatars/streamentry.svg" width="64" height="64" alt="streamentry" title="streamentry" /></a>
   <a href="https://github.com/ethan-cur"><img src=".github/avatars/ethan-cur.svg" width="64" height="64" alt="ethan-cur" title="ethan-cur" /></a>
+  <a href="https://github.com/scrummitch"><img src=".github/avatars/scrummitch.svg" width="64" height="64" alt="scrummitch" title="scrummitch" /></a>
   <a href="https://github.com/azeemkafridi"><img src=".github/avatars/azeemkafridi.svg" width="64" height="64" alt="azeemkafridi" title="azeemkafridi" /></a>
   <a href="https://github.com/robpalumbowow"><img src=".github/avatars/robpalumbowow.svg" width="64" height="64" alt="robpalumbowow" title="robpalumbowow" /></a>
   <a href="https://github.com/pepehostpl"><img src=".github/avatars/pepehostpl.svg" width="64" height="64" alt="pepehostpl" title="pepehostpl" /></a>
